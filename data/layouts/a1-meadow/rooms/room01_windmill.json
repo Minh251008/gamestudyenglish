@@ -1,0 +1,315 @@
+{
+  "roomType": "meadow_windmill",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "landmark_windmill",
+      "kind": "windmill",
+      "xRatio": 0.25,
+      "yRatio": 0.27,
+      "r": 92
+    },
+    {
+      "id": "landmark_well",
+      "kind": "stone_well",
+      "xRatio": 0.58,
+      "yRatio": 0.4,
+      "r": 52
+    },
+    {
+      "id": "crossroads_signpost",
+      "kind": "signpost",
+      "xRatio": 0.42,
+      "yRatio": 0.4,
+      "r": 18
+    },
+    {
+      "id": "rock_cluster_sw",
+      "kind": "rock_cluster",
+      "xRatio": 0.31,
+      "yRatio": 0.7,
+      "r": 68
+    },
+    {
+      "id": "rock_cluster_se",
+      "kind": "rock_cluster",
+      "xRatio": 0.74,
+      "yRatio": 0.66,
+      "r": 68
+    },
+    {
+      "id": "oak_west_perimeter",
+      "kind": "oak_large",
+      "xRatio": 0.14,
+      "yRatio": 0.4,
+      "r": 44
+    },
+    {
+      "id": "oak_east_perimeter",
+      "kind": "oak_large",
+      "xRatio": 0.85,
+      "yRatio": 0.34,
+      "r": 44
+    },
+    {
+      "id": "birch_ne_grove",
+      "kind": "birch_tall",
+      "xRatio": 0.75,
+      "yRatio": 0.23,
+      "r": 30
+    },
+    {
+      "id": "fence_sw_edge",
+      "kind": "fence_h",
+      "xRatio": 0.17,
+      "yRatio": 0.76,
+      "r": 38
+    },
+    {
+      "id": "fence_se_edge",
+      "kind": "fence_h",
+      "xRatio": 0.865,
+      "yRatio": 0.745,
+      "r": 38
+    },
+    {
+      "id": "se_ancient_milestone",
+      "kind": "milestone",
+      "xRatio": 0.745,
+      "yRatio": 0.855,
+      "r": 22
+    }
+  ],
+  "zones": [],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.13,
+      "yRatio": 0.56
+    },
+    {
+      "xRatio": 0.18,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.36,
+      "yRatio": 0.17
+    },
+    {
+      "xRatio": 0.55,
+      "yRatio": 0.16
+    },
+    {
+      "xRatio": 0.83,
+      "yRatio": 0.2
+    },
+    {
+      "xRatio": 0.9,
+      "yRatio": 0.49
+    },
+    {
+      "xRatio": 0.86,
+      "yRatio": 0.82
+    },
+    {
+      "xRatio": 0.63,
+      "yRatio": 0.84
+    },
+    {
+      "xRatio": 0.44,
+      "yRatio": 0.84
+    },
+    {
+      "xRatio": 0.15,
+      "yRatio": 0.69
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.78,
+    "yRatio": 0.3
+  },
+  "id": "meadow_01_windmill",
+  "name": "01 · Đồng Cỏ Cối Xay Gió",
+  "subtitle": "Nắng sớm trên ngã tư cổ",
+  "nodeType": "combat",
+  "lightingPreset": "morningDew",
+  "width": 3400,
+  "height": 2200,
+  "margin": 520,
+  "seed": 10101,
+  "defaultShowMobs": true,
+  "playerSpawn": {
+    "xRatio": 0.5,
+    "yRatio": 0.54
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.14,
+      "yRatio": 0.095
+    },
+    {
+      "xRatio": 0.3,
+      "yRatio": 0.075
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.082
+    },
+    {
+      "xRatio": 0.7,
+      "yRatio": 0.078
+    },
+    {
+      "xRatio": 0.855,
+      "yRatio": 0.105
+    },
+    {
+      "xRatio": 0.935,
+      "yRatio": 0.215
+    },
+    {
+      "xRatio": 0.955,
+      "yRatio": 0.42
+    },
+    {
+      "xRatio": 0.948,
+      "yRatio": 0.625
+    },
+    {
+      "xRatio": 0.918,
+      "yRatio": 0.805
+    },
+    {
+      "xRatio": 0.835,
+      "yRatio": 0.905
+    },
+    {
+      "xRatio": 0.675,
+      "yRatio": 0.932
+    },
+    {
+      "xRatio": 0.495,
+      "yRatio": 0.922
+    },
+    {
+      "xRatio": 0.315,
+      "yRatio": 0.935
+    },
+    {
+      "xRatio": 0.155,
+      "yRatio": 0.898
+    },
+    {
+      "xRatio": 0.068,
+      "yRatio": 0.785
+    },
+    {
+      "xRatio": 0.045,
+      "yRatio": 0.565
+    },
+    {
+      "xRatio": 0.058,
+      "yRatio": 0.335
+    },
+    {
+      "xRatio": 0.082,
+      "yRatio": 0.185
+    }
+  ],
+  "paths": [
+    {
+      "id": "main_trade_road",
+      "width": 155,
+      "points": [
+        {
+          "xRatio": 0,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.1,
+          "yRatio": 0.55
+        },
+        {
+          "xRatio": 0.2,
+          "yRatio": 0.53
+        },
+        {
+          "xRatio": 0.32,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.49
+        },
+        {
+          "xRatio": 0.56,
+          "yRatio": 0.505
+        },
+        {
+          "xRatio": 0.68,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.84,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 1,
+          "yRatio": 0.48
+        }
+      ]
+    },
+    {
+      "id": "windmill_courtyard_lane",
+      "width": 122,
+      "points": [
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.49
+        },
+        {
+          "xRatio": 0.4,
+          "yRatio": 0.44
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.39
+        },
+        {
+          "xRatio": 0.31,
+          "yRatio": 0.34
+        },
+        {
+          "xRatio": 0.26,
+          "yRatio": 0.3
+        }
+      ]
+    },
+    {
+      "id": "se_milestone_trail",
+      "width": 106,
+      "points": [
+        {
+          "xRatio": 0.58,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.63,
+          "yRatio": 0.565
+        },
+        {
+          "xRatio": 0.68,
+          "yRatio": 0.63
+        },
+        {
+          "xRatio": 0.725,
+          "yRatio": 0.71
+        },
+        {
+          "xRatio": 0.76,
+          "yRatio": 0.78
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room01_windmill.js"
+}

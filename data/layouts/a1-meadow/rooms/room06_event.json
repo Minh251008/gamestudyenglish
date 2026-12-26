@@ -1,0 +1,305 @@
+{
+  "roomType": "meadow_event",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "sacred_chest_altar",
+      "kind": "rune_chest_altar",
+      "xRatio": 0.5,
+      "yRatio": 0.47,
+      "r": 56
+    },
+    {
+      "id": "sacred_rune_statue",
+      "kind": "rune_statue",
+      "xRatio": 0.5,
+      "yRatio": 0.28,
+      "r": 54
+    },
+    {
+      "id": "inscribed_stone_nw",
+      "kind": "inscribed_stone",
+      "xRatio": 0.32,
+      "yRatio": 0.36,
+      "r": 32
+    },
+    {
+      "id": "inscribed_stone_ne",
+      "kind": "inscribed_stone",
+      "xRatio": 0.68,
+      "yRatio": 0.36,
+      "r": 32
+    },
+    {
+      "id": "inscribed_stone_sw",
+      "kind": "inscribed_stone",
+      "xRatio": 0.32,
+      "yRatio": 0.66,
+      "r": 32
+    },
+    {
+      "id": "inscribed_stone_se",
+      "kind": "inscribed_stone",
+      "xRatio": 0.68,
+      "yRatio": 0.66,
+      "r": 32
+    }
+  ],
+  "zones": [
+    {
+      "id": "sacred_spring_pool",
+      "kind": "sacred_spring",
+      "xRatio": 0.5,
+      "yRatio": 0.5
+    }
+  ],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.84,
+      "yRatio": 0.5
+    },
+    {
+      "xRatio": 0.75,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.17
+    },
+    {
+      "xRatio": 0.25,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.16,
+      "yRatio": 0.5
+    },
+    {
+      "xRatio": 0.25,
+      "yRatio": 0.76
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.83
+    },
+    {
+      "xRatio": 0.75,
+      "yRatio": 0.76
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.5,
+    "yRatio": 0.47
+  },
+  "id": "meadow_06_event",
+  "name": "06 · Suối Thần Cổ Ngữ",
+  "subtitle": "Khoảng rừng linh thiêng lọt ba luồng nắng",
+  "nodeType": "event",
+  "lightingPreset": "morningDew",
+  "width": 2800,
+  "height": 1900,
+  "margin": 520,
+  "seed": 60606,
+  "defaultShowMobs": true,
+  "playerSpawn": {
+    "xRatio": 0.24,
+    "yRatio": 0.56
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.08
+    },
+    {
+      "xRatio": 0.618,
+      "yRatio": 0.088
+    },
+    {
+      "xRatio": 0.728,
+      "yRatio": 0.118
+    },
+    {
+      "xRatio": 0.822,
+      "yRatio": 0.172
+    },
+    {
+      "xRatio": 0.892,
+      "yRatio": 0.252
+    },
+    {
+      "xRatio": 0.934,
+      "yRatio": 0.355
+    },
+    {
+      "xRatio": 0.95,
+      "yRatio": 0.478
+    },
+    {
+      "xRatio": 0.946,
+      "yRatio": 0.585
+    },
+    {
+      "xRatio": 0.916,
+      "yRatio": 0.695
+    },
+    {
+      "xRatio": 0.862,
+      "yRatio": 0.79
+    },
+    {
+      "xRatio": 0.782,
+      "yRatio": 0.86
+    },
+    {
+      "xRatio": 0.678,
+      "yRatio": 0.902
+    },
+    {
+      "xRatio": 0.562,
+      "yRatio": 0.92
+    },
+    {
+      "xRatio": 0.442,
+      "yRatio": 0.918
+    },
+    {
+      "xRatio": 0.326,
+      "yRatio": 0.898
+    },
+    {
+      "xRatio": 0.222,
+      "yRatio": 0.856
+    },
+    {
+      "xRatio": 0.142,
+      "yRatio": 0.785
+    },
+    {
+      "xRatio": 0.086,
+      "yRatio": 0.688
+    },
+    {
+      "xRatio": 0.056,
+      "yRatio": 0.578
+    },
+    {
+      "xRatio": 0.05,
+      "yRatio": 0.468
+    },
+    {
+      "xRatio": 0.068,
+      "yRatio": 0.352
+    },
+    {
+      "xRatio": 0.112,
+      "yRatio": 0.248
+    },
+    {
+      "xRatio": 0.184,
+      "yRatio": 0.168
+    },
+    {
+      "xRatio": 0.28,
+      "yRatio": 0.114
+    },
+    {
+      "xRatio": 0.386,
+      "yRatio": 0.086
+    }
+  ],
+  "paths": [
+    {
+      "id": "west_sacred_approach",
+      "width": 118,
+      "points": [
+        {
+          "xRatio": -0.05,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.05,
+          "yRatio": 0.565
+        },
+        {
+          "xRatio": 0.15,
+          "yRatio": 0.562
+        },
+        {
+          "xRatio": 0.24,
+          "yRatio": 0.556
+        },
+        {
+          "xRatio": 0.315,
+          "yRatio": 0.525
+        },
+        {
+          "xRatio": 0.372,
+          "yRatio": 0.495
+        }
+      ]
+    },
+    {
+      "id": "east_forest_exit",
+      "width": 102,
+      "points": [
+        {
+          "xRatio": 0.74,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.84,
+          "yRatio": 0.508
+        },
+        {
+          "xRatio": 0.94,
+          "yRatio": 0.502
+        },
+        {
+          "xRatio": 1.05,
+          "yRatio": 0.5
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room06_event.js",
+  "eventNode": {
+    "id": "sacred_chest",
+    "kind": "rune_chest_altar",
+    "xRatio": 0.5,
+    "yRatio": 0.47
+  },
+  "vengeanceSpawns": [
+    {
+      "xRatio": 0.84,
+      "yRatio": 0.5
+    },
+    {
+      "xRatio": 0.75,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.17
+    },
+    {
+      "xRatio": 0.25,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.16,
+      "yRatio": 0.5
+    },
+    {
+      "xRatio": 0.25,
+      "yRatio": 0.76
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.83
+    },
+    {
+      "xRatio": 0.75,
+      "yRatio": 0.76
+    }
+  ]
+}

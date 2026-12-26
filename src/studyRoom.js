@@ -9,13 +9,14 @@
        + Mặt sau: gõ chủ động từ tiếng Anh (event.code chống Unikey), che mờ ví dụ
          & khóa âm thanh cho tới khi trả lời, gợi ý từng chữ tăng dần (`Gợi ý` -> `Thêm một chữ`)
        + Khóa chặt `1 · ↺ Cần ôn` (đẩy về cuối hàng đợi) & `2 · ✓ Đã nhớ` -> đủ 10/10 mở Giai đoạn 2
-   - GIAI ĐOẠN 2 — BÀI TẬP 3 CẤP CHUẨN THE FORUM (TRỘN NGẪU NHIÊN 8 DẠNG + ĐẾM NGƯỢC TỪNG CÂU):
+   - GIAI ĐOẠN 2 — BÀI TẬP 3 CẤP (TRỘN NGẪU NHIÊN 6–7 DẠNG + ĐẾM NGƯỢC TỪNG CÂU):
        + ⭐ Cấp Dễ (16 câu, đạt >= 75%, 35–60s/câu): Đúng/Sai, Trắc nghiệm Anh-Việt & Việt-Anh,
-         Trắc nghiệm điền câu, Nghe phát âm, Ghép đôi 4 cặp (không tính giờ), Điền câu (có gạt Gợi ý nghĩa)
-       + ⭐⭐ Cấp Vừa (16 câu, đạt >= 80%, 25–45s/câu): Trộn đủ cả 8 dạng + 2 bảng Ghép đôi + Gõ từ dịch nghĩa
-       + ⭐⭐⭐ Cấp Khó (10 câu, chuẩn 100%, 20–30s/câu): Phần lớn Tự gõ KHÔNG gợi ý nghĩa + Ghép đôi +
+         Trắc nghiệm điền câu, Ghép đôi 4 cặp (không tính giờ), Điền câu (có gạt Gợi ý nghĩa)
+       + ⭐⭐ Cấp Vừa (18 câu, đạt >= 80%, 25–45s/câu): Trộn đủ 7 dạng + 2 bảng Ghép đôi + Gõ từ dịch nghĩa
+       + ⭐⭐⭐ Cấp Khó (12 câu, chuẩn 100%, 20–30s/câu): Nặng Tự gõ KHÔNG gợi ý nghĩa + Ghép đôi +
          Trắc nghiệm tốc độ — sai 1 câu hoặc hết giờ hiện GIẢI THÍCH đỏ & nút `Ôn lại thẻ học →` dừng ngay!
        + Phản hồi tức thì kèm hộp `GIẢI THÍCH` + nút `Câu tiếp theo →` (Enter), tổng kết `Xem lại câu sai`!
+       + (Bài tập Luyện Nghe được tách riêng sang `src/listeningRoom.js` để phát triển độc lập.)
    - ÔN NHANH 4 MỨC: 1 Chưa nhớ (10 phút) · 2 Khó (6 giờ) · 3 Nhớ (1 ngày) · 4 Dễ (3 ngày)
    ============================================================================ */
 (function (global) {
@@ -28,8 +29,6 @@
     mcq_en_vi: 'Trắc nghiệm · Anh → Việt',
     mcq_vi_en: 'Trắc nghiệm · Việt → Anh',
     mcq_cloze: 'Trắc nghiệm điền câu',
-    listen_mcq: '🔊 Nghe phát âm',
-    listen_type: '🎧 Nghe viết',
     match: 'Ghép đôi 4 cặp',
     cloze: 'Điền từ vào câu',
     write_en: 'Gõ từ tiếng Anh',
@@ -42,8 +41,8 @@
       roman: 'I',
       stars: '★☆☆',
       starsSolid: '⭐',
-      summary: '16 câu trộn 8 dạng: Đúng/Sai, Trắc nghiệm 2 chiều, Điền câu trắc nghiệm, Nghe chọn, Nghe viết (3 lượt nghe), Ghép đôi & Điền câu tự gõ.',
-      goal: 'Đạt từ 75% (12/16) để nhận 1★ và mở khóa 10 từ mang vào Leo Tầng · 30–60s/câu',
+      summary: '16 câu trộn 6 dạng: Đúng/Sai, Trắc nghiệm 2 chiều, Điền câu trắc nghiệm, Ghép đôi & Điền câu tự gõ.',
+      goal: 'Đạt từ 75% (12/16) để nhận 1★ và mở khóa các từ trong bài mang vào Leo Tầng · 35–60s/câu',
     },
     2: {
       num: 2,
@@ -51,8 +50,8 @@
       roman: 'II',
       stars: '★★☆',
       starsSolid: '⭐⭐',
-      summary: '18 câu trộn đủ cả 9 dạng (2 bảng Ghép đôi 4 cặp, Nghe viết 2 lượt nghe, Điền câu & Gõ từ dịch nghĩa).',
-      goal: 'Đạt từ 80% (15/18) để nhận 2★ · Thời gian siết chặt hơn (20–45s/câu)',
+      summary: '18 câu trộn đủ 7 dạng (2 bảng Ghép đôi 4 cặp, Trắc nghiệm 2 chiều, Điền câu & Gõ từ dịch nghĩa).',
+      goal: 'Đạt từ 80% (15/18) để nhận 2★ · Thời gian siết chặt hơn (25–45s/câu)',
     },
     3: {
       num: 3,
@@ -60,7 +59,7 @@
       roman: 'III',
       stars: '★★★',
       starsSolid: '⭐⭐⭐',
-      summary: '12 câu tốc độ cao: Nghe viết (1 lượt nghe, 20s), Điền câu KHÔNG gợi ý, Gõ từ dịch nghĩa, Ghép đôi & Trắc nghiệm 20s.',
+      summary: '12 câu tốc độ cao: Điền câu KHÔNG gợi ý, Gõ từ dịch nghĩa, Ghép đôi 4 cặp & Trắc nghiệm 20s.',
       goal: 'Chuẩn 100% — sai 1 câu hoặc hết giờ sẽ dừng ngay để ôn lại thẻ! Nhận 3★',
     },
   };
@@ -172,9 +171,9 @@
     _getTierCfg(tierNum) {
       const tMap = (this.cfg && this.cfg.exerciseTiers) || {};
       const defaults = {
-        1: { count: 16, passPct: 75, strict: false, allowMeaningHint: true, listenReplays: 3, timers: { tf: 35, mcq: 45, mcq_cloze: 45, listen_mcq: 45, listen_type: 30, cloze: 60, write_en: 60, match: 0 } },
-        2: { count: 18, passPct: 80, strict: false, allowMeaningHint: true, listenReplays: 2, timers: { tf: 25, mcq: 30, mcq_cloze: 30, listen_mcq: 30, listen_type: 20, cloze: 45, write_en: 45, match: 0 } },
-        3: { count: 12, passPct: 100, strict: true, allowMeaningHint: false, listenReplays: 1, timers: { tf: 15, mcq: 20, mcq_cloze: 20, listen_mcq: 20, listen_type: 20, cloze: 30, write_en: 30, match: 0 } },
+        1: { count: 16, passPct: 75, strict: false, allowMeaningHint: true, timers: { tf: 35, mcq: 45, mcq_cloze: 45, cloze: 60, write_en: 60, match: 0 } },
+        2: { count: 18, passPct: 80, strict: false, allowMeaningHint: true, timers: { tf: 25, mcq: 30, mcq_cloze: 30, cloze: 45, write_en: 45, match: 0 } },
+        3: { count: 12, passPct: 100, strict: true, allowMeaningHint: false, timers: { tf: 15, mcq: 20, mcq_cloze: 20, cloze: 30, write_en: 30, match: 0 } },
       };
       return Object.assign({}, TIER_META[tierNum], defaults[tierNum], tMap[tierNum] || {});
     }
@@ -471,42 +470,37 @@
       const tCfg = this._getTierCfg(tierNum);
       const timers = tCfg.timers;
 
-      // Danh sách dạng trộn ngẫu nhiên theo đúng chuẩn The Forum!
+      // Danh sách dạng trộn ngẫu nhiên (không kèm phần Nghe — đã tách sang Phòng Luyện Nghe riêng)
       let rawModes;
       if (tierNum === 1) {
-        // Dễ — 16 câu trộn 8 dạng
+        // Dễ — 16 câu trộn 6 dạng
         rawModes = [
           'tf', 'tf', 'tf',
           'mcq_en_vi', 'mcq_en_vi', 'mcq_en_vi',
-          'mcq_vi_en', 'mcq_vi_en',
-          'mcq_cloze', 'mcq_cloze',
-          'listen_mcq', 'listen_mcq',
-          'listen_type',
+          'mcq_vi_en', 'mcq_vi_en', 'mcq_vi_en',
+          'mcq_cloze', 'mcq_cloze', 'mcq_cloze',
           'match',
-          'cloze', 'cloze',
+          'cloze', 'cloze', 'cloze',
         ];
       } else if (tierNum === 2) {
-        // Vừa — 18 câu trộn đủ cả 9 dạng
+        // Vừa — 18 câu trộn đủ 7 dạng
         rawModes = [
           'tf', 'tf',
-          'mcq_en_vi', 'mcq_en_vi',
-          'mcq_vi_en', 'mcq_vi_en',
+          'mcq_en_vi', 'mcq_en_vi', 'mcq_en_vi',
+          'mcq_vi_en', 'mcq_vi_en', 'mcq_vi_en',
           'mcq_cloze', 'mcq_cloze',
-          'listen_mcq', 'listen_mcq',
-          'listen_type', 'listen_type',
-          'match', 'match',
-          'cloze', 'cloze',
-          'write_en', 'write_en',
-        ];
-      } else {
-        // Khó — 12 câu tốc độ cao, nặng tự gõ KHÔNG gợi ý, nghe viết & ghép đôi
-        rawModes = [
-          'mcq_en_vi',
-          'mcq_cloze',
-          'listen_type', 'listen_type',
           'match', 'match',
           'cloze', 'cloze', 'cloze',
           'write_en', 'write_en', 'write_en',
+        ];
+      } else {
+        // Khó — 12 câu tốc độ cao, nặng tự gõ KHÔNG gợi ý & ghép đôi
+        rawModes = [
+          'mcq_en_vi',
+          'mcq_cloze',
+          'match', 'match',
+          'cloze', 'cloze', 'cloze', 'cloze',
+          'write_en', 'write_en', 'write_en', 'write_en',
         ];
       }
 
@@ -616,37 +610,6 @@
           };
         }
 
-        if (mode === 'listen_mcq') {
-          const dists = getDistractors(w, 3);
-          const choices = shuffle([
-            { label: `${w.en} — ${w.vi}`, isCorrect: true },
-            ...dists.map((d) => ({ label: `${d.en} — ${d.vi}`, isCorrect: false })),
-          ]);
-          return {
-            type: 'listen_mcq',
-            modeLabel: MODE_LABELS.listen_mcq,
-            timerSec: timers.listen_mcq || 45,
-            word: w,
-            choices,
-            promptText: 'Nghe phát âm tiếng Anh và chọn đúng từ bạn nghe được:',
-            correctText: `${w.en} (${w.vi})`,
-            explanation: baseExpl,
-          };
-        }
-
-        if (mode === 'listen_type') {
-          return {
-            type: 'listen_type',
-            modeLabel: MODE_LABELS.listen_type,
-            timerSec: timers.listen_type || 20,
-            maxReplays: tCfg.listenReplays != null ? tCfg.listenReplays : 2,
-            word: w,
-            promptText: 'Nghe phát âm tiếng Anh và gõ lại đúng từ bạn nghe được',
-            correctText: `${w.en} (${w.vi})`,
-            explanation: baseExpl,
-          };
-        }
-
         if (mode === 'cloze') {
           const cloze = this.wordStore.makeClozeSentence(w);
           return {
@@ -694,18 +657,12 @@
         typedBuf: '',
         wrongShake: false,
         showMeaningHint: Boolean(tCfg.allowMeaningHint),
-        replaysLeft: q.maxReplays != null ? q.maxReplays : 99,
         // Ghép đôi 4 cặp kiểu lồng nghĩa chuẩn The Forum
         selectedLeftId: null,
         matchPairs: {}, // { [leftWordId]: rightWordId }
       };
 
       this._startQuestionTimer(q.timerSec || 0);
-
-      // Chỉ tự phát âm ở các dạng KHÔNG lộ đáp án (không tự đọc ở write_en!)
-      if ((q.type === 'listen_mcq' || q.type === 'listen_type' || q.type === 'tf' || q.type === 'mcq_en_vi') && q.word) {
-        this.audio.speakWord(q.word.en);
-      }
     }
 
     _recordExMistake(word, userAnswerText, question) {
@@ -779,7 +736,7 @@
       const q = this.exQuestions[this.exIdx];
       const es = this.exState;
       if (!q || !es || es.locked) return;
-      if (q.type !== 'cloze' && q.type !== 'write_en' && q.type !== 'listen_type') return;
+      if (q.type !== 'cloze' && q.type !== 'write_en') return;
 
       const attempt = es.typedBuf.trim().toLowerCase();
       if (!attempt) return;
@@ -791,14 +748,7 @@
       const q = this.exQuestions[this.exIdx];
       const es = this.exState;
       if (!q || !es || !q.word) return;
-      if (q.type === 'listen_type' && !es.locked) {
-        if (es.replaysLeft <= 0) return;
-        es.replaysLeft -= 1;
-        this.audio.speakWord(q.word.en);
-        this._render();
-        return;
-      }
-      if (q.type === 'listen_mcq' || q.type === 'tf' || q.type === 'mcq_en_vi' || es.locked) {
+      if (q.type === 'tf' || q.type === 'mcq_en_vi' || es.locked) {
         this.audio.speakWord(q.word.en);
       }
     }
@@ -1056,7 +1006,7 @@
         return;
       }
 
-      if ((q.type === 'mcq_en_vi' || q.type === 'mcq_vi_en' || q.type === 'mcq_cloze' || q.type === 'listen_mcq') && !e.repeat) {
+      if ((q.type === 'mcq_en_vi' || q.type === 'mcq_vi_en' || q.type === 'mcq_cloze') && !e.repeat) {
         const idxMap = { Digit1: 0, Digit2: 1, Digit3: 2, Digit4: 3, KeyA: 0, KeyB: 1, KeyC: 2, KeyD: 3 };
         if (code in idxMap) {
           e.preventDefault();
@@ -1073,7 +1023,7 @@
         return;
       }
 
-      if (q.type === 'cloze' || q.type === 'write_en' || q.type === 'listen_type') {
+      if (q.type === 'cloze' || q.type === 'write_en') {
         if (code === 'Backspace') {
           e.preventDefault();
           if (es.typedBuf.length > 0) {
@@ -1287,16 +1237,16 @@
         rateBar = `
           <div class="ff-rate-grid four${unlocked ? '' : ' locked'}">
             <button type="button" data-rev="again" class="ff-rate-btn again" ${unlocked ? '' : 'disabled'}>
-              <kbd>1</kbd><b>Chưa nhớ</b><small>10 phút</small>
+              <kbd>1</kbd><b>Chưa nhớ</b><small>1 ngày</small>
             </button>
             <button type="button" data-rev="hard" class="ff-rate-btn hard" ${unlocked ? '' : 'disabled'}>
-              <kbd>2</kbd><b>Khó</b><small>6 giờ</small>
+              <kbd>2</kbd><b>Khó</b><small>3 ngày</small>
             </button>
             <button type="button" data-rev="good" class="ff-rate-btn good" ${unlocked ? '' : 'disabled'}>
-              <kbd>3</kbd><b>Nhớ</b><small>1 ngày</small>
+              <kbd>3</kbd><b>Nhớ</b><small>7 ngày</small>
             </button>
             <button type="button" data-rev="easy" class="ff-rate-btn easy" ${unlocked ? '' : 'disabled'}>
-              <kbd>4</kbd><b>Dễ</b><small>3 ngày</small>
+              <kbd>4</kbd><b>Dễ</b><small>14 ngày</small>
             </button>
           </div>
         `;
@@ -1419,7 +1369,7 @@
         ? `<div class="ff-select-footer">
             <button type="button" id="sr-go-combat" class="btn-primary">⚔️ Mang ${this.words.length} từ Bài ${this.lessonNum} vào Leo Tầng ngay!</button>
           </div>`
-        : `<div class="sr-sub-note">Hoàn thành Cấp Dễ (16 câu, ≥ 75%) để mở khóa 10 từ Bài ${this.lessonNum} mang vào Leo Tầng!</div>`;
+        : `<div class="sr-sub-note">Hoàn thành Cấp Dễ (16 câu, ≥ 75%) để mở khóa ${this.words.length} từ Bài ${this.lessonNum} mang vào Leo Tầng!</div>`;
 
       return `
         ${banner}
@@ -1473,7 +1423,7 @@
           </div>
           ${!es.locked ? '<div class="sr-sub-note">Chọn đáp án hoặc bấm phím 1–2 / A–B</div>' : ''}
         `;
-      } else if (q.type === 'mcq_en_vi' || q.type === 'mcq_vi_en' || q.type === 'mcq_cloze' || q.type === 'listen_mcq') {
+      } else if (q.type === 'mcq_en_vi' || q.type === 'mcq_vi_en' || q.type === 'mcq_cloze') {
         let promptHtml = '';
         if (q.type === 'mcq_en_vi') {
           promptHtml = `
@@ -1488,20 +1438,13 @@
             <div class="ff-meaning-main">“${esc(q.word.viFull || q.word.vi)}”</div>
             <div class="sr-sub-note">Chọn từ tiếng Anh tương ứng</div>
           `;
-        } else if (q.type === 'mcq_cloze') {
+        } else {
           const sentHtml = es.locked
             ? esc(q.clozeText).replace('_____', `<span class="ff-inline-ans ${es.wasCorrect ? 'ok' : 'err'}">${esc(q.word.en)}</span>`)
             : esc(q.clozeText).replace('_____', '<span class="ff-inline-blank">_____</span>');
           promptHtml = `
             <div class="ff-cloze-sent">${sentHtml}</div>
             <div class="ff-cloze-hint">Chọn từ mang nghĩa: <b>“${esc(q.word.vi)}”</b></div>
-          `;
-        } else {
-          // listen_mcq
-          promptHtml = `
-            <div class="ff-listen-icon">🔊</div>
-            <div class="ff-tf-meaning">Nghe phát âm và chọn đúng từ bạn vừa nghe</div>
-            <button type="button" id="ex-spk" class="btn-secondary ff-listen-btn">🔊 Nghe lại phát âm (Tab)</button>
           `;
         }
 
@@ -1563,9 +1506,8 @@
           </div>
           ${checkRow}
         `;
-      } else if (q.type === 'cloze' || q.type === 'write_en' || q.type === 'listen_type') {
+      } else if (q.type === 'cloze' || q.type === 'write_en') {
         const isCloze = q.type === 'cloze';
-        const isListenType = q.type === 'listen_type';
         let promptHtml = '';
         if (isCloze) {
           const sentHtml = es.locked
@@ -1582,17 +1524,6 @@
           promptHtml = `
             <div class="ff-cloze-sent">${sentHtml}</div>
             ${hintRow}
-          `;
-        } else if (isListenType) {
-          const replayLabel = es.locked
-            ? '🔊 Nghe lại (Tab)'
-            : es.replaysLeft > 0
-              ? `🔊 Nghe lại (còn ${es.replaysLeft} lượt · Tab)`
-              : '🔇 Đã hết lượt nghe lại';
-          promptHtml = `
-            <div class="ff-listen-icon">🎧</div>
-            <div class="ff-tf-meaning">Nghe phát âm và gõ lại đúng từ tiếng Anh</div>
-            <button type="button" id="ex-spk" class="btn-secondary ff-listen-btn" ${!es.locked && es.replaysLeft <= 0 ? 'disabled' : ''}>${replayLabel}</button>
           `;
         } else {
           promptHtml = `

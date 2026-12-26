@@ -1,0 +1,473 @@
+{
+  "roomType": "meadow_brook",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "landmark_waterwheel",
+      "kind": "waterwheel",
+      "xRatio": 0.295,
+      "yRatio": 0.195,
+      "r": 62
+    },
+    {
+      "id": "east_lumber_stack",
+      "kind": "lumber_stack",
+      "xRatio": 0.78,
+      "yRatio": 0.42,
+      "r": 58
+    },
+    {
+      "id": "east_signpost",
+      "kind": "signpost",
+      "xRatio": 0.665,
+      "yRatio": 0.455,
+      "r": 18
+    },
+    {
+      "id": "east_barrels_yard",
+      "kind": "barrels",
+      "xRatio": 0.818,
+      "yRatio": 0.365,
+      "r": 30
+    },
+    {
+      "id": "east_woodpile_yard",
+      "kind": "woodpile",
+      "xRatio": 0.848,
+      "yRatio": 0.485,
+      "r": 34
+    },
+    {
+      "id": "east_rock_cluster",
+      "kind": "rock_cluster",
+      "xRatio": 0.84,
+      "yRatio": 0.72,
+      "r": 64
+    },
+    {
+      "id": "east_fence_yard_n",
+      "kind": "fence_h",
+      "xRatio": 0.735,
+      "yRatio": 0.205,
+      "r": 38
+    },
+    {
+      "id": "west_mossy_rock_m",
+      "kind": "mossy_rock_m",
+      "xRatio": 0.215,
+      "yRatio": 0.695,
+      "r": 34
+    },
+    {
+      "id": "west_oak_grove",
+      "kind": "oak_large",
+      "xRatio": 0.135,
+      "yRatio": 0.34,
+      "r": 44
+    },
+    {
+      "id": "west_birch_bank",
+      "kind": "birch_tall",
+      "xRatio": 0.29,
+      "yRatio": 0.415,
+      "r": 28
+    },
+    {
+      "id": "east_oak_north",
+      "kind": "oak_large",
+      "xRatio": 0.87,
+      "yRatio": 0.25,
+      "r": 44
+    }
+  ],
+  "zones": [
+    {
+      "id": "crystal_brook",
+      "kind": "water_stream",
+      "width": 175,
+      "points": [
+        {
+          "xRatio": 0.24,
+          "yRatio": -0.05
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.27
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.64,
+          "yRatio": 0.74
+        },
+        {
+          "xRatio": 0.76,
+          "yRatio": 1.05
+        }
+      ]
+    },
+    {
+      "id": "bridge_upper_stone",
+      "kind": "stone_bridge",
+      "xRatio": 0.36,
+      "yRatio": 0.27,
+      "width": 280,
+      "height": 120,
+      "angle": -0.6224
+    },
+    {
+      "id": "ford_center_stones",
+      "kind": "stepping_stones",
+      "xRatio": 0.5,
+      "yRatio": 0.51,
+      "width": 260,
+      "height": 112,
+      "angle": -0.7441
+    },
+    {
+      "id": "bridge_lower_stone",
+      "kind": "stone_bridge",
+      "xRatio": 0.64,
+      "yRatio": 0.74,
+      "width": 280,
+      "height": 120,
+      "angle": -0.6397
+    }
+  ],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.14,
+      "yRatio": 0.52
+    },
+    {
+      "xRatio": 0.19,
+      "yRatio": 0.35
+    },
+    {
+      "xRatio": 0.24,
+      "yRatio": 0.61
+    },
+    {
+      "xRatio": 0.34,
+      "yRatio": 0.7
+    },
+    {
+      "xRatio": 0.46,
+      "yRatio": 0.78
+    },
+    {
+      "xRatio": 0.55,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.66,
+      "yRatio": 0.29
+    },
+    {
+      "xRatio": 0.72,
+      "yRatio": 0.5
+    },
+    {
+      "xRatio": 0.85,
+      "yRatio": 0.39
+    },
+    {
+      "xRatio": 0.8,
+      "yRatio": 0.64
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.8,
+    "yRatio": 0.27
+  },
+  "id": "meadow_02_brook",
+  "name": "02 · Bờ Suối Guồng Nước",
+  "subtitle": "Nắng trưa qua cầu đá rêu & ghềnh cạn",
+  "nodeType": "combat",
+  "lightingPreset": "brightNoon",
+  "width": 3400,
+  "height": 2200,
+  "margin": 520,
+  "seed": 20202,
+  "defaultShowMobs": true,
+  "playerSpawn": {
+    "xRatio": 0.34,
+    "yRatio": 0.52
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.135,
+      "yRatio": 0.095
+    },
+    {
+      "xRatio": 0.295,
+      "yRatio": 0.075
+    },
+    {
+      "xRatio": 0.495,
+      "yRatio": 0.08
+    },
+    {
+      "xRatio": 0.695,
+      "yRatio": 0.078
+    },
+    {
+      "xRatio": 0.855,
+      "yRatio": 0.105
+    },
+    {
+      "xRatio": 0.935,
+      "yRatio": 0.22
+    },
+    {
+      "xRatio": 0.955,
+      "yRatio": 0.425
+    },
+    {
+      "xRatio": 0.948,
+      "yRatio": 0.63
+    },
+    {
+      "xRatio": 0.92,
+      "yRatio": 0.805
+    },
+    {
+      "xRatio": 0.838,
+      "yRatio": 0.905
+    },
+    {
+      "xRatio": 0.675,
+      "yRatio": 0.935
+    },
+    {
+      "xRatio": 0.495,
+      "yRatio": 0.922
+    },
+    {
+      "xRatio": 0.312,
+      "yRatio": 0.932
+    },
+    {
+      "xRatio": 0.152,
+      "yRatio": 0.896
+    },
+    {
+      "xRatio": 0.068,
+      "yRatio": 0.78
+    },
+    {
+      "xRatio": 0.045,
+      "yRatio": 0.56
+    },
+    {
+      "xRatio": 0.056,
+      "yRatio": 0.335
+    },
+    {
+      "xRatio": 0.082,
+      "yRatio": 0.185
+    }
+  ],
+  "paths": [
+    {
+      "id": "central_brook_road",
+      "width": 142,
+      "points": [
+        {
+          "xRatio": -0.06,
+          "yRatio": 0.54
+        },
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.53
+        },
+        {
+          "xRatio": 0.28,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.38,
+          "yRatio": 0.53
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.57
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.57,
+          "yRatio": 0.44
+        },
+        {
+          "xRatio": 0.68,
+          "yRatio": 0.42
+        },
+        {
+          "xRatio": 0.8,
+          "yRatio": 0.45
+        },
+        {
+          "xRatio": 1.06,
+          "yRatio": 0.47
+        }
+      ]
+    },
+    {
+      "id": "upper_waterwheel_lane",
+      "width": 118,
+      "points": [
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.53
+        },
+        {
+          "xRatio": 0.19,
+          "yRatio": 0.42
+        },
+        {
+          "xRatio": 0.26,
+          "yRatio": 0.34
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.27
+        },
+        {
+          "xRatio": 0.46,
+          "yRatio": 0.21
+        },
+        {
+          "xRatio": 0.6,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.32
+        },
+        {
+          "xRatio": 0.78,
+          "yRatio": 0.42
+        }
+      ]
+    },
+    {
+      "id": "lower_stone_bridge_lane",
+      "width": 114,
+      "points": [
+        {
+          "xRatio": 0.28,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.33,
+          "yRatio": 0.64
+        },
+        {
+          "xRatio": 0.42,
+          "yRatio": 0.74
+        },
+        {
+          "xRatio": 0.54,
+          "yRatio": 0.79
+        },
+        {
+          "xRatio": 0.64,
+          "yRatio": 0.74
+        },
+        {
+          "xRatio": 0.75,
+          "yRatio": 0.68
+        },
+        {
+          "xRatio": 0.83,
+          "yRatio": 0.57
+        },
+        {
+          "xRatio": 0.8,
+          "yRatio": 0.45
+        }
+      ]
+    },
+    {
+      "id": "east_dock_spur",
+      "width": 92,
+      "points": [
+        {
+          "xRatio": 0.57,
+          "yRatio": 0.44
+        },
+        {
+          "xRatio": 0.61,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.59,
+          "yRatio": 0.56
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room02_brook.js",
+  "waterPaths": [
+    {
+      "id": "crystal_brook",
+      "width": 175,
+      "points": [
+        {
+          "xRatio": 0.24,
+          "yRatio": -0.05
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.27
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.64,
+          "yRatio": 0.74
+        },
+        {
+          "xRatio": 0.76,
+          "yRatio": 1.05
+        }
+      ]
+    }
+  ],
+  "bridges": [
+    {
+      "id": "bridge_upper_stone",
+      "kind": "stone_bridge",
+      "xRatio": 0.36,
+      "yRatio": 0.27,
+      "width": 280,
+      "height": 120,
+      "angle": -0.6224
+    },
+    {
+      "id": "ford_center_stones",
+      "kind": "stepping_stones",
+      "xRatio": 0.5,
+      "yRatio": 0.51,
+      "width": 260,
+      "height": 112,
+      "angle": -0.7441
+    },
+    {
+      "id": "bridge_lower_stone",
+      "kind": "stone_bridge",
+      "xRatio": 0.64,
+      "yRatio": 0.74,
+      "width": 280,
+      "height": 120,
+      "angle": -0.6397
+    }
+  ]
+}

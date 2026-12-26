@@ -1,0 +1,655 @@
+{
+  "roomType": "meadow_wheat",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "landmark_barn_ruin",
+      "kind": "barn_ruin_wall",
+      "xRatio": 0.2,
+      "yRatio": 0.27,
+      "r": 92
+    },
+    {
+      "id": "hay_bale_nw",
+      "kind": "hay_bale",
+      "xRatio": 0.36,
+      "yRatio": 0.37,
+      "r": 44
+    },
+    {
+      "id": "hay_bale_ne",
+      "kind": "hay_bale",
+      "xRatio": 0.64,
+      "yRatio": 0.38,
+      "r": 44
+    },
+    {
+      "id": "hay_bale_sw",
+      "kind": "hay_bale",
+      "xRatio": 0.36,
+      "yRatio": 0.66,
+      "r": 44
+    },
+    {
+      "id": "hay_bale_se",
+      "kind": "hay_bale",
+      "xRatio": 0.64,
+      "yRatio": 0.66,
+      "r": 44
+    },
+    {
+      "id": "landmark_broken_cart",
+      "kind": "broken_cart",
+      "xRatio": 0.75,
+      "yRatio": 0.49,
+      "r": 56
+    },
+    {
+      "id": "scarecrow_sw",
+      "kind": "scarecrow",
+      "xRatio": 0.22,
+      "yRatio": 0.65,
+      "r": 22
+    },
+    {
+      "id": "oak_west_edge",
+      "kind": "oak_large",
+      "xRatio": 0.095,
+      "yRatio": 0.415,
+      "r": 44
+    },
+    {
+      "id": "stone_fence_nw_yard",
+      "kind": "low_stone_fence",
+      "xRatio": 0.305,
+      "yRatio": 0.125,
+      "r": 38
+    },
+    {
+      "id": "birch_north_edge",
+      "kind": "birch_tall",
+      "xRatio": 0.575,
+      "yRatio": 0.135,
+      "r": 30
+    },
+    {
+      "id": "stone_fence_east_edge",
+      "kind": "low_stone_fence",
+      "xRatio": 0.895,
+      "yRatio": 0.48,
+      "r": 42
+    },
+    {
+      "id": "oak_south_edge",
+      "kind": "oak_large",
+      "xRatio": 0.5,
+      "yRatio": 0.875,
+      "r": 44
+    }
+  ],
+  "zones": [
+    {
+      "id": "wheat_sw",
+      "kind": "wheat_field",
+      "polygon": [
+        {
+          "xRatio": 0.085,
+          "yRatio": 0.595
+        },
+        {
+          "xRatio": 0.175,
+          "yRatio": 0.58
+        },
+        {
+          "xRatio": 0.27,
+          "yRatio": 0.595
+        },
+        {
+          "xRatio": 0.28,
+          "yRatio": 0.71
+        },
+        {
+          "xRatio": 0.268,
+          "yRatio": 0.845
+        },
+        {
+          "xRatio": 0.215,
+          "yRatio": 0.875
+        },
+        {
+          "xRatio": 0.145,
+          "yRatio": 0.842
+        },
+        {
+          "xRatio": 0.086,
+          "yRatio": 0.742
+        }
+      ]
+    },
+    {
+      "id": "wheat_nw_mid",
+      "kind": "wheat_field",
+      "polygon": [
+        {
+          "xRatio": 0.34,
+          "yRatio": 0.135
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.12
+        },
+        {
+          "xRatio": 0.532,
+          "yRatio": 0.132
+        },
+        {
+          "xRatio": 0.54,
+          "yRatio": 0.228
+        },
+        {
+          "xRatio": 0.512,
+          "yRatio": 0.276
+        },
+        {
+          "xRatio": 0.405,
+          "yRatio": 0.28
+        },
+        {
+          "xRatio": 0.345,
+          "yRatio": 0.258
+        }
+      ]
+    },
+    {
+      "id": "wheat_ne",
+      "kind": "wheat_field",
+      "polygon": [
+        {
+          "xRatio": 0.625,
+          "yRatio": 0.155
+        },
+        {
+          "xRatio": 0.745,
+          "yRatio": 0.14
+        },
+        {
+          "xRatio": 0.865,
+          "yRatio": 0.165
+        },
+        {
+          "xRatio": 0.9,
+          "yRatio": 0.255
+        },
+        {
+          "xRatio": 0.892,
+          "yRatio": 0.365
+        },
+        {
+          "xRatio": 0.805,
+          "yRatio": 0.378
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.362
+        },
+        {
+          "xRatio": 0.665,
+          "yRatio": 0.305
+        },
+        {
+          "xRatio": 0.62,
+          "yRatio": 0.255
+        }
+      ]
+    },
+    {
+      "id": "wheat_se",
+      "kind": "wheat_field",
+      "polygon": [
+        {
+          "xRatio": 0.725,
+          "yRatio": 0.615
+        },
+        {
+          "xRatio": 0.825,
+          "yRatio": 0.6
+        },
+        {
+          "xRatio": 0.905,
+          "yRatio": 0.628
+        },
+        {
+          "xRatio": 0.91,
+          "yRatio": 0.745
+        },
+        {
+          "xRatio": 0.872,
+          "yRatio": 0.848
+        },
+        {
+          "xRatio": 0.79,
+          "yRatio": 0.87
+        },
+        {
+          "xRatio": 0.728,
+          "yRatio": 0.835
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.715
+        }
+      ]
+    }
+  ],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.13,
+      "yRatio": 0.51
+    },
+    {
+      "xRatio": 0.2,
+      "yRatio": 0.17
+    },
+    {
+      "xRatio": 0.32,
+      "yRatio": 0.32
+    },
+    {
+      "xRatio": 0.57,
+      "yRatio": 0.25
+    },
+    {
+      "xRatio": 0.88,
+      "yRatio": 0.19
+    },
+    {
+      "xRatio": 0.86,
+      "yRatio": 0.49
+    },
+    {
+      "xRatio": 0.88,
+      "yRatio": 0.82
+    },
+    {
+      "xRatio": 0.69,
+      "yRatio": 0.8
+    },
+    {
+      "xRatio": 0.35,
+      "yRatio": 0.82
+    },
+    {
+      "xRatio": 0.15,
+      "yRatio": 0.86
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.79,
+    "yRatio": 0.27
+  },
+  "id": "meadow_03_wheat",
+  "name": "03 · Nông Trại Lúa Mì",
+  "subtitle": "Nắng chiều vàng rực trên sân đập lúa",
+  "nodeType": "combat",
+  "lightingPreset": "goldenHour",
+  "width": 3500,
+  "height": 2250,
+  "margin": 520,
+  "seed": 30303,
+  "defaultShowMobs": true,
+  "playerSpawn": {
+    "xRatio": 0.5,
+    "yRatio": 0.52
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.145,
+      "yRatio": 0.09
+    },
+    {
+      "xRatio": 0.305,
+      "yRatio": 0.075
+    },
+    {
+      "xRatio": 0.505,
+      "yRatio": 0.08
+    },
+    {
+      "xRatio": 0.705,
+      "yRatio": 0.078
+    },
+    {
+      "xRatio": 0.858,
+      "yRatio": 0.105
+    },
+    {
+      "xRatio": 0.936,
+      "yRatio": 0.215
+    },
+    {
+      "xRatio": 0.955,
+      "yRatio": 0.425
+    },
+    {
+      "xRatio": 0.946,
+      "yRatio": 0.63
+    },
+    {
+      "xRatio": 0.916,
+      "yRatio": 0.81
+    },
+    {
+      "xRatio": 0.832,
+      "yRatio": 0.908
+    },
+    {
+      "xRatio": 0.672,
+      "yRatio": 0.935
+    },
+    {
+      "xRatio": 0.495,
+      "yRatio": 0.922
+    },
+    {
+      "xRatio": 0.312,
+      "yRatio": 0.934
+    },
+    {
+      "xRatio": 0.152,
+      "yRatio": 0.896
+    },
+    {
+      "xRatio": 0.068,
+      "yRatio": 0.782
+    },
+    {
+      "xRatio": 0.045,
+      "yRatio": 0.562
+    },
+    {
+      "xRatio": 0.058,
+      "yRatio": 0.335
+    },
+    {
+      "xRatio": 0.084,
+      "yRatio": 0.182
+    }
+  ],
+  "paths": [
+    {
+      "id": "main_farm_lane",
+      "width": 158,
+      "points": [
+        {
+          "xRatio": -0.04,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.1,
+          "yRatio": 0.515
+        },
+        {
+          "xRatio": 0.2,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.31,
+          "yRatio": 0.515
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.58,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.7,
+          "yRatio": 0.515
+        },
+        {
+          "xRatio": 0.82,
+          "yRatio": 0.505
+        },
+        {
+          "xRatio": 0.92,
+          "yRatio": 0.495
+        },
+        {
+          "xRatio": 1.04,
+          "yRatio": 0.49
+        }
+      ]
+    },
+    {
+      "id": "nw_barn_lane",
+      "width": 120,
+      "points": [
+        {
+          "xRatio": 0.4,
+          "yRatio": 0.48
+        },
+        {
+          "xRatio": 0.34,
+          "yRatio": 0.43
+        },
+        {
+          "xRatio": 0.28,
+          "yRatio": 0.36
+        },
+        {
+          "xRatio": 0.22,
+          "yRatio": 0.3
+        }
+      ]
+    },
+    {
+      "id": "se_cart_lane",
+      "width": 112,
+      "points": [
+        {
+          "xRatio": 0.66,
+          "yRatio": 0.54
+        },
+        {
+          "xRatio": 0.7,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.735,
+          "yRatio": 0.54
+        },
+        {
+          "xRatio": 0.75,
+          "yRatio": 0.505
+        },
+        {
+          "xRatio": 0.7,
+          "yRatio": 0.66
+        },
+        {
+          "xRatio": 0.695,
+          "yRatio": 0.78
+        },
+        {
+          "xRatio": 0.69,
+          "yRatio": 0.89
+        }
+      ]
+    },
+    {
+      "id": "north_harvest_track",
+      "width": 102,
+      "points": [
+        {
+          "xRatio": 0.54,
+          "yRatio": 0.36
+        },
+        {
+          "xRatio": 0.565,
+          "yRatio": 0.29
+        },
+        {
+          "xRatio": 0.585,
+          "yRatio": 0.2
+        },
+        {
+          "xRatio": 0.59,
+          "yRatio": 0.11
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room03_wheat.js",
+  "wheatFields": [
+    {
+      "id": "wheat_sw",
+      "polygon": [
+        {
+          "xRatio": 0.085,
+          "yRatio": 0.595
+        },
+        {
+          "xRatio": 0.175,
+          "yRatio": 0.58
+        },
+        {
+          "xRatio": 0.27,
+          "yRatio": 0.595
+        },
+        {
+          "xRatio": 0.28,
+          "yRatio": 0.71
+        },
+        {
+          "xRatio": 0.268,
+          "yRatio": 0.845
+        },
+        {
+          "xRatio": 0.215,
+          "yRatio": 0.875
+        },
+        {
+          "xRatio": 0.145,
+          "yRatio": 0.842
+        },
+        {
+          "xRatio": 0.086,
+          "yRatio": 0.742
+        }
+      ]
+    },
+    {
+      "id": "wheat_nw_mid",
+      "polygon": [
+        {
+          "xRatio": 0.34,
+          "yRatio": 0.135
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.12
+        },
+        {
+          "xRatio": 0.532,
+          "yRatio": 0.132
+        },
+        {
+          "xRatio": 0.54,
+          "yRatio": 0.228
+        },
+        {
+          "xRatio": 0.512,
+          "yRatio": 0.276
+        },
+        {
+          "xRatio": 0.405,
+          "yRatio": 0.28
+        },
+        {
+          "xRatio": 0.345,
+          "yRatio": 0.258
+        }
+      ]
+    },
+    {
+      "id": "wheat_ne",
+      "polygon": [
+        {
+          "xRatio": 0.625,
+          "yRatio": 0.155
+        },
+        {
+          "xRatio": 0.745,
+          "yRatio": 0.14
+        },
+        {
+          "xRatio": 0.865,
+          "yRatio": 0.165
+        },
+        {
+          "xRatio": 0.9,
+          "yRatio": 0.255
+        },
+        {
+          "xRatio": 0.892,
+          "yRatio": 0.365
+        },
+        {
+          "xRatio": 0.805,
+          "yRatio": 0.378
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.362
+        },
+        {
+          "xRatio": 0.665,
+          "yRatio": 0.305
+        },
+        {
+          "xRatio": 0.62,
+          "yRatio": 0.255
+        }
+      ]
+    },
+    {
+      "id": "wheat_se",
+      "polygon": [
+        {
+          "xRatio": 0.725,
+          "yRatio": 0.615
+        },
+        {
+          "xRatio": 0.825,
+          "yRatio": 0.6
+        },
+        {
+          "xRatio": 0.905,
+          "yRatio": 0.628
+        },
+        {
+          "xRatio": 0.91,
+          "yRatio": 0.745
+        },
+        {
+          "xRatio": 0.872,
+          "yRatio": 0.848
+        },
+        {
+          "xRatio": 0.79,
+          "yRatio": 0.87
+        },
+        {
+          "xRatio": 0.728,
+          "yRatio": 0.835
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.715
+        }
+      ]
+    }
+  ]
+}

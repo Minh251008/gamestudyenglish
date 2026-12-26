@@ -1,0 +1,320 @@
+{
+  "roomType": "meadow_shop",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "camp_great_oak",
+      "kind": "great_oak",
+      "xRatio": 0.4,
+      "yRatio": 0.28,
+      "r": 64
+    },
+    {
+      "id": "camp_merchant_wagon",
+      "kind": "merchant_wagon",
+      "xRatio": 0.63,
+      "yRatio": 0.3,
+      "r": 72
+    },
+    {
+      "id": "shop_pedestal_left",
+      "kind": "rune_pedestal",
+      "xRatio": 0.42,
+      "yRatio": 0.46,
+      "r": 20
+    },
+    {
+      "id": "shop_pedestal_center",
+      "kind": "rune_pedestal",
+      "xRatio": 0.52,
+      "yRatio": 0.45,
+      "r": 20
+    },
+    {
+      "id": "shop_pedestal_right",
+      "kind": "rune_pedestal",
+      "xRatio": 0.62,
+      "yRatio": 0.46,
+      "r": 20
+    },
+    {
+      "id": "camp_campfire_kettle",
+      "kind": "campfire_kettle",
+      "xRatio": 0.28,
+      "yRatio": 0.47,
+      "r": 34
+    },
+    {
+      "id": "camp_merchant_npc",
+      "kind": "merchant_npc",
+      "xRatio": 0.35,
+      "yRatio": 0.41,
+      "r": 22
+    },
+    {
+      "id": "camp_supply_crates",
+      "kind": "supply_crates",
+      "xRatio": 0.74,
+      "yRatio": 0.36,
+      "r": 38
+    },
+    {
+      "id": "camp_lantern_west",
+      "kind": "lantern_post",
+      "xRatio": 0.22,
+      "yRatio": 0.51,
+      "r": 14
+    },
+    {
+      "id": "camp_lantern_east_n",
+      "kind": "lantern_post",
+      "xRatio": 0.76,
+      "yRatio": 0.49,
+      "r": 14
+    },
+    {
+      "id": "camp_lantern_east_s",
+      "kind": "lantern_post",
+      "xRatio": 0.84,
+      "yRatio": 0.58,
+      "r": 14
+    },
+    {
+      "id": "exit_signpost",
+      "kind": "signpost",
+      "xRatio": 0.895,
+      "yRatio": 0.482,
+      "r": 16
+    },
+    {
+      "id": "camp_woodpile",
+      "kind": "woodpile",
+      "xRatio": 0.215,
+      "yRatio": 0.425,
+      "r": 28
+    },
+    {
+      "id": "camp_barrels_wagon",
+      "kind": "barrels",
+      "xRatio": 0.705,
+      "yRatio": 0.315,
+      "r": 26
+    },
+    {
+      "id": "camp_fence_nw",
+      "kind": "fence_h",
+      "xRatio": 0.255,
+      "yRatio": 0.225,
+      "r": 34
+    },
+    {
+      "id": "camp_fence_ne",
+      "kind": "fence_h",
+      "xRatio": 0.745,
+      "yRatio": 0.168,
+      "r": 34
+    }
+  ],
+  "zones": [],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.14,
+      "yRatio": 0.62
+    },
+    {
+      "xRatio": 0.22,
+      "yRatio": 0.29
+    },
+    {
+      "xRatio": 0.52,
+      "yRatio": 0.18
+    },
+    {
+      "xRatio": 0.8,
+      "yRatio": 0.25
+    },
+    {
+      "xRatio": 0.83,
+      "yRatio": 0.7
+    },
+    {
+      "xRatio": 0.42,
+      "yRatio": 0.82
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.78,
+    "yRatio": 0.24
+  },
+  "id": "meadow_05_shop",
+  "name": "05 · Trại Thương Nhân",
+  "subtitle": "Chiều tà ấm áp bên bếp lửa & xe hàng",
+  "nodeType": "shop",
+  "lightingPreset": "goldenHour",
+  "width": 2600,
+  "height": 1800,
+  "margin": 520,
+  "seed": 50505,
+  "defaultShowMobs": false,
+  "playerSpawn": {
+    "xRatio": 0.2,
+    "yRatio": 0.62
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.165,
+      "yRatio": 0.112
+    },
+    {
+      "xRatio": 0.305,
+      "yRatio": 0.084
+    },
+    {
+      "xRatio": 0.455,
+      "yRatio": 0.08
+    },
+    {
+      "xRatio": 0.605,
+      "yRatio": 0.083
+    },
+    {
+      "xRatio": 0.745,
+      "yRatio": 0.098
+    },
+    {
+      "xRatio": 0.865,
+      "yRatio": 0.145
+    },
+    {
+      "xRatio": 0.928,
+      "yRatio": 0.255
+    },
+    {
+      "xRatio": 0.95,
+      "yRatio": 0.405
+    },
+    {
+      "xRatio": 0.948,
+      "yRatio": 0.56
+    },
+    {
+      "xRatio": 0.925,
+      "yRatio": 0.715
+    },
+    {
+      "xRatio": 0.862,
+      "yRatio": 0.84
+    },
+    {
+      "xRatio": 0.748,
+      "yRatio": 0.904
+    },
+    {
+      "xRatio": 0.6,
+      "yRatio": 0.92
+    },
+    {
+      "xRatio": 0.44,
+      "yRatio": 0.916
+    },
+    {
+      "xRatio": 0.295,
+      "yRatio": 0.902
+    },
+    {
+      "xRatio": 0.165,
+      "yRatio": 0.858
+    },
+    {
+      "xRatio": 0.082,
+      "yRatio": 0.752
+    },
+    {
+      "xRatio": 0.052,
+      "yRatio": 0.605
+    },
+    {
+      "xRatio": 0.05,
+      "yRatio": 0.445
+    },
+    {
+      "xRatio": 0.072,
+      "yRatio": 0.275
+    },
+    {
+      "xRatio": 0.108,
+      "yRatio": 0.178
+    }
+  ],
+  "paths": [
+    {
+      "id": "merchant_trade_trail",
+      "width": 146,
+      "points": [
+        {
+          "xRatio": -0.05,
+          "yRatio": 0.62
+        },
+        {
+          "xRatio": 0.08,
+          "yRatio": 0.622
+        },
+        {
+          "xRatio": 0.2,
+          "yRatio": 0.62
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.608
+        },
+        {
+          "xRatio": 0.52,
+          "yRatio": 0.59
+        },
+        {
+          "xRatio": 0.66,
+          "yRatio": 0.572
+        },
+        {
+          "xRatio": 0.8,
+          "yRatio": 0.55
+        },
+        {
+          "xRatio": 0.92,
+          "yRatio": 0.534
+        },
+        {
+          "xRatio": 1.05,
+          "yRatio": 0.52
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room05_shop.js",
+  "shopSlots": [
+    {
+      "id": "slot_left",
+      "xRatio": 0.42,
+      "yRatio": 0.46,
+      "label": "Thẻ 1"
+    },
+    {
+      "id": "slot_center",
+      "xRatio": 0.52,
+      "yRatio": 0.45,
+      "label": "Thẻ 2"
+    },
+    {
+      "id": "slot_right",
+      "xRatio": 0.62,
+      "yRatio": 0.46,
+      "label": "Thẻ 3"
+    }
+  ],
+  "exitPortal": {
+    "xRatio": 0.9,
+    "yRatio": 0.52,
+    "kind": "signpost",
+    "label": "Lối ra"
+  }
+}

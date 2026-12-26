@@ -1,0 +1,2929 @@
+{
+  "roomType": "meadow_windmill",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "landmark_windmill",
+      "kind": "windmill",
+      "xRatio": 0.25,
+      "yRatio": 0.27,
+      "r": 92
+    },
+    {
+      "id": "landmark_well",
+      "kind": "stone_well",
+      "xRatio": 0.58,
+      "yRatio": 0.4,
+      "r": 52
+    },
+    {
+      "id": "crossroads_signpost",
+      "kind": "signpost",
+      "xRatio": 0.42,
+      "yRatio": 0.4,
+      "r": 18
+    },
+    {
+      "id": "rock_cluster_sw",
+      "kind": "rock_cluster",
+      "xRatio": 0.31,
+      "yRatio": 0.7,
+      "r": 68
+    },
+    {
+      "id": "rock_cluster_se",
+      "kind": "rock_cluster",
+      "xRatio": 0.74,
+      "yRatio": 0.66,
+      "r": 68
+    },
+    {
+      "id": "oak_west_perimeter",
+      "kind": "oak_large",
+      "xRatio": 0.14,
+      "yRatio": 0.4,
+      "r": 44
+    },
+    {
+      "id": "oak_east_perimeter",
+      "kind": "oak_large",
+      "xRatio": 0.85,
+      "yRatio": 0.34,
+      "r": 44
+    },
+    {
+      "id": "birch_ne_grove",
+      "kind": "birch_tall",
+      "xRatio": 0.75,
+      "yRatio": 0.23,
+      "r": 30
+    },
+    {
+      "id": "fence_sw_edge",
+      "kind": "fence_h",
+      "xRatio": 0.17,
+      "yRatio": 0.76,
+      "r": 38
+    },
+    {
+      "id": "fence_se_edge",
+      "kind": "fence_h",
+      "xRatio": 0.865,
+      "yRatio": 0.745,
+      "r": 38
+    },
+    {
+      "id": "se_ancient_milestone",
+      "kind": "milestone",
+      "xRatio": 0.745,
+      "yRatio": 0.855,
+      "r": 22
+    }
+  ],
+  "zones": [],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.13,
+      "yRatio": 0.56
+    },
+    {
+      "xRatio": 0.18,
+      "yRatio": 0.24
+    },
+    {
+      "xRatio": 0.36,
+      "yRatio": 0.17
+    },
+    {
+      "xRatio": 0.55,
+      "yRatio": 0.16
+    },
+    {
+      "xRatio": 0.83,
+      "yRatio": 0.2
+    },
+    {
+      "xRatio": 0.9,
+      "yRatio": 0.49
+    },
+    {
+      "xRatio": 0.86,
+      "yRatio": 0.82
+    },
+    {
+      "xRatio": 0.63,
+      "yRatio": 0.84
+    },
+    {
+      "xRatio": 0.44,
+      "yRatio": 0.84
+    },
+    {
+      "xRatio": 0.15,
+      "yRatio": 0.69
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.78,
+    "yRatio": 0.3
+  },
+  "region": "a1-meadow",
+  "title": "Thảo Nguyên Xanh · A1",
+  "version": "1.0.0",
+  "width": 3400,
+  "height": 2200,
+  "lightingPresets": [
+    "morningDew",
+    "brightNoon",
+    "goldenHour",
+    "mysticTwilight"
+  ],
+  "routeGraph": {
+    "tiers": [
+      {
+        "tier": 0,
+        "label": "Chặng I · Khởi hành",
+        "roomIds": [
+          "meadow_01_windmill"
+        ]
+      },
+      {
+        "tier": 1,
+        "label": "Chặng II · Nhánh đồng quê",
+        "roomIds": [
+          "meadow_02_brook",
+          "meadow_03_wheat"
+        ]
+      },
+      {
+        "tier": 2,
+        "label": "Chặng III · Ngã ba thử thách",
+        "roomIds": [
+          "meadow_04_megalith",
+          "meadow_05_shop",
+          "meadow_06_event"
+        ]
+      },
+      {
+        "tier": 3,
+        "label": "Chặng IV · Đỉnh cao tầng",
+        "roomIds": [
+          "meadow_07_boss"
+        ]
+      }
+    ],
+    "edges": [
+      [
+        "meadow_01_windmill",
+        "meadow_02_brook"
+      ],
+      [
+        "meadow_01_windmill",
+        "meadow_03_wheat"
+      ],
+      [
+        "meadow_02_brook",
+        "meadow_04_megalith"
+      ],
+      [
+        "meadow_02_brook",
+        "meadow_05_shop"
+      ],
+      [
+        "meadow_03_wheat",
+        "meadow_05_shop"
+      ],
+      [
+        "meadow_03_wheat",
+        "meadow_06_event"
+      ],
+      [
+        "meadow_04_megalith",
+        "meadow_07_boss"
+      ],
+      [
+        "meadow_05_shop",
+        "meadow_07_boss"
+      ],
+      [
+        "meadow_06_event",
+        "meadow_07_boss"
+      ]
+    ]
+  },
+  "layouts": [
+    {
+      "roomType": "meadow_windmill",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "landmark_windmill",
+          "kind": "windmill",
+          "xRatio": 0.25,
+          "yRatio": 0.27,
+          "r": 92
+        },
+        {
+          "id": "landmark_well",
+          "kind": "stone_well",
+          "xRatio": 0.58,
+          "yRatio": 0.4,
+          "r": 52
+        },
+        {
+          "id": "crossroads_signpost",
+          "kind": "signpost",
+          "xRatio": 0.42,
+          "yRatio": 0.4,
+          "r": 18
+        },
+        {
+          "id": "rock_cluster_sw",
+          "kind": "rock_cluster",
+          "xRatio": 0.31,
+          "yRatio": 0.7,
+          "r": 68
+        },
+        {
+          "id": "rock_cluster_se",
+          "kind": "rock_cluster",
+          "xRatio": 0.74,
+          "yRatio": 0.66,
+          "r": 68
+        },
+        {
+          "id": "oak_west_perimeter",
+          "kind": "oak_large",
+          "xRatio": 0.14,
+          "yRatio": 0.4,
+          "r": 44
+        },
+        {
+          "id": "oak_east_perimeter",
+          "kind": "oak_large",
+          "xRatio": 0.85,
+          "yRatio": 0.34,
+          "r": 44
+        },
+        {
+          "id": "birch_ne_grove",
+          "kind": "birch_tall",
+          "xRatio": 0.75,
+          "yRatio": 0.23,
+          "r": 30
+        },
+        {
+          "id": "fence_sw_edge",
+          "kind": "fence_h",
+          "xRatio": 0.17,
+          "yRatio": 0.76,
+          "r": 38
+        },
+        {
+          "id": "fence_se_edge",
+          "kind": "fence_h",
+          "xRatio": 0.865,
+          "yRatio": 0.745,
+          "r": 38
+        },
+        {
+          "id": "se_ancient_milestone",
+          "kind": "milestone",
+          "xRatio": 0.745,
+          "yRatio": 0.855,
+          "r": 22
+        }
+      ],
+      "zones": [],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.13,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.18,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.17
+        },
+        {
+          "xRatio": 0.55,
+          "yRatio": 0.16
+        },
+        {
+          "xRatio": 0.83,
+          "yRatio": 0.2
+        },
+        {
+          "xRatio": 0.9,
+          "yRatio": 0.49
+        },
+        {
+          "xRatio": 0.86,
+          "yRatio": 0.82
+        },
+        {
+          "xRatio": 0.63,
+          "yRatio": 0.84
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.84
+        },
+        {
+          "xRatio": 0.15,
+          "yRatio": 0.69
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.78,
+        "yRatio": 0.3
+      },
+      "id": "meadow_01_windmill",
+      "name": "01 · Đồng Cỏ Cối Xay Gió",
+      "subtitle": "Nắng sớm trên ngã tư cổ",
+      "nodeType": "combat",
+      "lightingPreset": "morningDew",
+      "width": 3400,
+      "height": 2200,
+      "margin": 520,
+      "seed": 10101,
+      "defaultShowMobs": true,
+      "playerSpawn": {
+        "xRatio": 0.5,
+        "yRatio": 0.54
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.095
+        },
+        {
+          "xRatio": 0.3,
+          "yRatio": 0.075
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.082
+        },
+        {
+          "xRatio": 0.7,
+          "yRatio": 0.078
+        },
+        {
+          "xRatio": 0.855,
+          "yRatio": 0.105
+        },
+        {
+          "xRatio": 0.935,
+          "yRatio": 0.215
+        },
+        {
+          "xRatio": 0.955,
+          "yRatio": 0.42
+        },
+        {
+          "xRatio": 0.948,
+          "yRatio": 0.625
+        },
+        {
+          "xRatio": 0.918,
+          "yRatio": 0.805
+        },
+        {
+          "xRatio": 0.835,
+          "yRatio": 0.905
+        },
+        {
+          "xRatio": 0.675,
+          "yRatio": 0.932
+        },
+        {
+          "xRatio": 0.495,
+          "yRatio": 0.922
+        },
+        {
+          "xRatio": 0.315,
+          "yRatio": 0.935
+        },
+        {
+          "xRatio": 0.155,
+          "yRatio": 0.898
+        },
+        {
+          "xRatio": 0.068,
+          "yRatio": 0.785
+        },
+        {
+          "xRatio": 0.045,
+          "yRatio": 0.565
+        },
+        {
+          "xRatio": 0.058,
+          "yRatio": 0.335
+        },
+        {
+          "xRatio": 0.082,
+          "yRatio": 0.185
+        }
+      ],
+      "paths": [
+        {
+          "id": "main_trade_road",
+          "width": 155,
+          "points": [
+            {
+              "xRatio": 0,
+              "yRatio": 0.56
+            },
+            {
+              "xRatio": 0.1,
+              "yRatio": 0.55
+            },
+            {
+              "xRatio": 0.2,
+              "yRatio": 0.53
+            },
+            {
+              "xRatio": 0.32,
+              "yRatio": 0.51
+            },
+            {
+              "xRatio": 0.44,
+              "yRatio": 0.49
+            },
+            {
+              "xRatio": 0.56,
+              "yRatio": 0.505
+            },
+            {
+              "xRatio": 0.68,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.84,
+              "yRatio": 0.5
+            },
+            {
+              "xRatio": 1,
+              "yRatio": 0.48
+            }
+          ]
+        },
+        {
+          "id": "windmill_courtyard_lane",
+          "width": 122,
+          "points": [
+            {
+              "xRatio": 0.44,
+              "yRatio": 0.49
+            },
+            {
+              "xRatio": 0.4,
+              "yRatio": 0.44
+            },
+            {
+              "xRatio": 0.36,
+              "yRatio": 0.39
+            },
+            {
+              "xRatio": 0.31,
+              "yRatio": 0.34
+            },
+            {
+              "xRatio": 0.26,
+              "yRatio": 0.3
+            }
+          ]
+        },
+        {
+          "id": "se_milestone_trail",
+          "width": 106,
+          "points": [
+            {
+              "xRatio": 0.58,
+              "yRatio": 0.51
+            },
+            {
+              "xRatio": 0.63,
+              "yRatio": 0.565
+            },
+            {
+              "xRatio": 0.68,
+              "yRatio": 0.63
+            },
+            {
+              "xRatio": 0.725,
+              "yRatio": 0.71
+            },
+            {
+              "xRatio": 0.76,
+              "yRatio": 0.78
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room01_windmill.js"
+    },
+    {
+      "roomType": "meadow_brook",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "landmark_waterwheel",
+          "kind": "waterwheel",
+          "xRatio": 0.295,
+          "yRatio": 0.195,
+          "r": 62
+        },
+        {
+          "id": "east_lumber_stack",
+          "kind": "lumber_stack",
+          "xRatio": 0.78,
+          "yRatio": 0.42,
+          "r": 58
+        },
+        {
+          "id": "east_signpost",
+          "kind": "signpost",
+          "xRatio": 0.665,
+          "yRatio": 0.455,
+          "r": 18
+        },
+        {
+          "id": "east_barrels_yard",
+          "kind": "barrels",
+          "xRatio": 0.818,
+          "yRatio": 0.365,
+          "r": 30
+        },
+        {
+          "id": "east_woodpile_yard",
+          "kind": "woodpile",
+          "xRatio": 0.848,
+          "yRatio": 0.485,
+          "r": 34
+        },
+        {
+          "id": "east_rock_cluster",
+          "kind": "rock_cluster",
+          "xRatio": 0.84,
+          "yRatio": 0.72,
+          "r": 64
+        },
+        {
+          "id": "east_fence_yard_n",
+          "kind": "fence_h",
+          "xRatio": 0.735,
+          "yRatio": 0.205,
+          "r": 38
+        },
+        {
+          "id": "west_mossy_rock_m",
+          "kind": "mossy_rock_m",
+          "xRatio": 0.215,
+          "yRatio": 0.695,
+          "r": 34
+        },
+        {
+          "id": "west_oak_grove",
+          "kind": "oak_large",
+          "xRatio": 0.135,
+          "yRatio": 0.34,
+          "r": 44
+        },
+        {
+          "id": "west_birch_bank",
+          "kind": "birch_tall",
+          "xRatio": 0.29,
+          "yRatio": 0.415,
+          "r": 28
+        },
+        {
+          "id": "east_oak_north",
+          "kind": "oak_large",
+          "xRatio": 0.87,
+          "yRatio": 0.25,
+          "r": 44
+        }
+      ],
+      "zones": [
+        {
+          "id": "crystal_brook",
+          "kind": "water_stream",
+          "width": 175,
+          "points": [
+            {
+              "xRatio": 0.24,
+              "yRatio": -0.05
+            },
+            {
+              "xRatio": 0.36,
+              "yRatio": 0.27
+            },
+            {
+              "xRatio": 0.5,
+              "yRatio": 0.51
+            },
+            {
+              "xRatio": 0.64,
+              "yRatio": 0.74
+            },
+            {
+              "xRatio": 0.76,
+              "yRatio": 1.05
+            }
+          ]
+        },
+        {
+          "id": "bridge_upper_stone",
+          "kind": "stone_bridge",
+          "xRatio": 0.36,
+          "yRatio": 0.27,
+          "width": 280,
+          "height": 120,
+          "angle": -0.6224
+        },
+        {
+          "id": "ford_center_stones",
+          "kind": "stepping_stones",
+          "xRatio": 0.5,
+          "yRatio": 0.51,
+          "width": 260,
+          "height": 112,
+          "angle": -0.7441
+        },
+        {
+          "id": "bridge_lower_stone",
+          "kind": "stone_bridge",
+          "xRatio": 0.64,
+          "yRatio": 0.74,
+          "width": 280,
+          "height": 120,
+          "angle": -0.6397
+        }
+      ],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.19,
+          "yRatio": 0.35
+        },
+        {
+          "xRatio": 0.24,
+          "yRatio": 0.61
+        },
+        {
+          "xRatio": 0.34,
+          "yRatio": 0.7
+        },
+        {
+          "xRatio": 0.46,
+          "yRatio": 0.78
+        },
+        {
+          "xRatio": 0.55,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.66,
+          "yRatio": 0.29
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.85,
+          "yRatio": 0.39
+        },
+        {
+          "xRatio": 0.8,
+          "yRatio": 0.64
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.8,
+        "yRatio": 0.27
+      },
+      "id": "meadow_02_brook",
+      "name": "02 · Bờ Suối Guồng Nước",
+      "subtitle": "Nắng trưa qua cầu đá rêu & ghềnh cạn",
+      "nodeType": "combat",
+      "lightingPreset": "brightNoon",
+      "width": 3400,
+      "height": 2200,
+      "margin": 520,
+      "seed": 20202,
+      "defaultShowMobs": true,
+      "playerSpawn": {
+        "xRatio": 0.34,
+        "yRatio": 0.52
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.135,
+          "yRatio": 0.095
+        },
+        {
+          "xRatio": 0.295,
+          "yRatio": 0.075
+        },
+        {
+          "xRatio": 0.495,
+          "yRatio": 0.08
+        },
+        {
+          "xRatio": 0.695,
+          "yRatio": 0.078
+        },
+        {
+          "xRatio": 0.855,
+          "yRatio": 0.105
+        },
+        {
+          "xRatio": 0.935,
+          "yRatio": 0.22
+        },
+        {
+          "xRatio": 0.955,
+          "yRatio": 0.425
+        },
+        {
+          "xRatio": 0.948,
+          "yRatio": 0.63
+        },
+        {
+          "xRatio": 0.92,
+          "yRatio": 0.805
+        },
+        {
+          "xRatio": 0.838,
+          "yRatio": 0.905
+        },
+        {
+          "xRatio": 0.675,
+          "yRatio": 0.935
+        },
+        {
+          "xRatio": 0.495,
+          "yRatio": 0.922
+        },
+        {
+          "xRatio": 0.312,
+          "yRatio": 0.932
+        },
+        {
+          "xRatio": 0.152,
+          "yRatio": 0.896
+        },
+        {
+          "xRatio": 0.068,
+          "yRatio": 0.78
+        },
+        {
+          "xRatio": 0.045,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.056,
+          "yRatio": 0.335
+        },
+        {
+          "xRatio": 0.082,
+          "yRatio": 0.185
+        }
+      ],
+      "paths": [
+        {
+          "id": "central_brook_road",
+          "width": 142,
+          "points": [
+            {
+              "xRatio": -0.06,
+              "yRatio": 0.54
+            },
+            {
+              "xRatio": 0.14,
+              "yRatio": 0.53
+            },
+            {
+              "xRatio": 0.28,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.38,
+              "yRatio": 0.53
+            },
+            {
+              "xRatio": 0.44,
+              "yRatio": 0.57
+            },
+            {
+              "xRatio": 0.5,
+              "yRatio": 0.51
+            },
+            {
+              "xRatio": 0.57,
+              "yRatio": 0.44
+            },
+            {
+              "xRatio": 0.68,
+              "yRatio": 0.42
+            },
+            {
+              "xRatio": 0.8,
+              "yRatio": 0.45
+            },
+            {
+              "xRatio": 1.06,
+              "yRatio": 0.47
+            }
+          ]
+        },
+        {
+          "id": "upper_waterwheel_lane",
+          "width": 118,
+          "points": [
+            {
+              "xRatio": 0.14,
+              "yRatio": 0.53
+            },
+            {
+              "xRatio": 0.19,
+              "yRatio": 0.42
+            },
+            {
+              "xRatio": 0.26,
+              "yRatio": 0.34
+            },
+            {
+              "xRatio": 0.36,
+              "yRatio": 0.27
+            },
+            {
+              "xRatio": 0.46,
+              "yRatio": 0.21
+            },
+            {
+              "xRatio": 0.6,
+              "yRatio": 0.24
+            },
+            {
+              "xRatio": 0.72,
+              "yRatio": 0.32
+            },
+            {
+              "xRatio": 0.78,
+              "yRatio": 0.42
+            }
+          ]
+        },
+        {
+          "id": "lower_stone_bridge_lane",
+          "width": 114,
+          "points": [
+            {
+              "xRatio": 0.28,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.33,
+              "yRatio": 0.64
+            },
+            {
+              "xRatio": 0.42,
+              "yRatio": 0.74
+            },
+            {
+              "xRatio": 0.54,
+              "yRatio": 0.79
+            },
+            {
+              "xRatio": 0.64,
+              "yRatio": 0.74
+            },
+            {
+              "xRatio": 0.75,
+              "yRatio": 0.68
+            },
+            {
+              "xRatio": 0.83,
+              "yRatio": 0.57
+            },
+            {
+              "xRatio": 0.8,
+              "yRatio": 0.45
+            }
+          ]
+        },
+        {
+          "id": "east_dock_spur",
+          "width": 92,
+          "points": [
+            {
+              "xRatio": 0.57,
+              "yRatio": 0.44
+            },
+            {
+              "xRatio": 0.61,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.59,
+              "yRatio": 0.56
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room02_brook.js",
+      "waterPaths": [
+        {
+          "id": "crystal_brook",
+          "width": 175,
+          "points": [
+            {
+              "xRatio": 0.24,
+              "yRatio": -0.05
+            },
+            {
+              "xRatio": 0.36,
+              "yRatio": 0.27
+            },
+            {
+              "xRatio": 0.5,
+              "yRatio": 0.51
+            },
+            {
+              "xRatio": 0.64,
+              "yRatio": 0.74
+            },
+            {
+              "xRatio": 0.76,
+              "yRatio": 1.05
+            }
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "id": "bridge_upper_stone",
+          "kind": "stone_bridge",
+          "xRatio": 0.36,
+          "yRatio": 0.27,
+          "width": 280,
+          "height": 120,
+          "angle": -0.6224
+        },
+        {
+          "id": "ford_center_stones",
+          "kind": "stepping_stones",
+          "xRatio": 0.5,
+          "yRatio": 0.51,
+          "width": 260,
+          "height": 112,
+          "angle": -0.7441
+        },
+        {
+          "id": "bridge_lower_stone",
+          "kind": "stone_bridge",
+          "xRatio": 0.64,
+          "yRatio": 0.74,
+          "width": 280,
+          "height": 120,
+          "angle": -0.6397
+        }
+      ]
+    },
+    {
+      "roomType": "meadow_wheat",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "landmark_barn_ruin",
+          "kind": "barn_ruin_wall",
+          "xRatio": 0.2,
+          "yRatio": 0.27,
+          "r": 92
+        },
+        {
+          "id": "hay_bale_nw",
+          "kind": "hay_bale",
+          "xRatio": 0.36,
+          "yRatio": 0.37,
+          "r": 44
+        },
+        {
+          "id": "hay_bale_ne",
+          "kind": "hay_bale",
+          "xRatio": 0.64,
+          "yRatio": 0.38,
+          "r": 44
+        },
+        {
+          "id": "hay_bale_sw",
+          "kind": "hay_bale",
+          "xRatio": 0.36,
+          "yRatio": 0.66,
+          "r": 44
+        },
+        {
+          "id": "hay_bale_se",
+          "kind": "hay_bale",
+          "xRatio": 0.64,
+          "yRatio": 0.66,
+          "r": 44
+        },
+        {
+          "id": "landmark_broken_cart",
+          "kind": "broken_cart",
+          "xRatio": 0.75,
+          "yRatio": 0.49,
+          "r": 56
+        },
+        {
+          "id": "scarecrow_sw",
+          "kind": "scarecrow",
+          "xRatio": 0.22,
+          "yRatio": 0.65,
+          "r": 22
+        },
+        {
+          "id": "oak_west_edge",
+          "kind": "oak_large",
+          "xRatio": 0.095,
+          "yRatio": 0.415,
+          "r": 44
+        },
+        {
+          "id": "stone_fence_nw_yard",
+          "kind": "low_stone_fence",
+          "xRatio": 0.305,
+          "yRatio": 0.125,
+          "r": 38
+        },
+        {
+          "id": "birch_north_edge",
+          "kind": "birch_tall",
+          "xRatio": 0.575,
+          "yRatio": 0.135,
+          "r": 30
+        },
+        {
+          "id": "stone_fence_east_edge",
+          "kind": "low_stone_fence",
+          "xRatio": 0.895,
+          "yRatio": 0.48,
+          "r": 42
+        },
+        {
+          "id": "oak_south_edge",
+          "kind": "oak_large",
+          "xRatio": 0.5,
+          "yRatio": 0.875,
+          "r": 44
+        }
+      ],
+      "zones": [
+        {
+          "id": "wheat_sw",
+          "kind": "wheat_field",
+          "polygon": [
+            {
+              "xRatio": 0.085,
+              "yRatio": 0.595
+            },
+            {
+              "xRatio": 0.175,
+              "yRatio": 0.58
+            },
+            {
+              "xRatio": 0.27,
+              "yRatio": 0.595
+            },
+            {
+              "xRatio": 0.28,
+              "yRatio": 0.71
+            },
+            {
+              "xRatio": 0.268,
+              "yRatio": 0.845
+            },
+            {
+              "xRatio": 0.215,
+              "yRatio": 0.875
+            },
+            {
+              "xRatio": 0.145,
+              "yRatio": 0.842
+            },
+            {
+              "xRatio": 0.086,
+              "yRatio": 0.742
+            }
+          ]
+        },
+        {
+          "id": "wheat_nw_mid",
+          "kind": "wheat_field",
+          "polygon": [
+            {
+              "xRatio": 0.34,
+              "yRatio": 0.135
+            },
+            {
+              "xRatio": 0.44,
+              "yRatio": 0.12
+            },
+            {
+              "xRatio": 0.532,
+              "yRatio": 0.132
+            },
+            {
+              "xRatio": 0.54,
+              "yRatio": 0.228
+            },
+            {
+              "xRatio": 0.512,
+              "yRatio": 0.276
+            },
+            {
+              "xRatio": 0.405,
+              "yRatio": 0.28
+            },
+            {
+              "xRatio": 0.345,
+              "yRatio": 0.258
+            }
+          ]
+        },
+        {
+          "id": "wheat_ne",
+          "kind": "wheat_field",
+          "polygon": [
+            {
+              "xRatio": 0.625,
+              "yRatio": 0.155
+            },
+            {
+              "xRatio": 0.745,
+              "yRatio": 0.14
+            },
+            {
+              "xRatio": 0.865,
+              "yRatio": 0.165
+            },
+            {
+              "xRatio": 0.9,
+              "yRatio": 0.255
+            },
+            {
+              "xRatio": 0.892,
+              "yRatio": 0.365
+            },
+            {
+              "xRatio": 0.805,
+              "yRatio": 0.378
+            },
+            {
+              "xRatio": 0.72,
+              "yRatio": 0.362
+            },
+            {
+              "xRatio": 0.665,
+              "yRatio": 0.305
+            },
+            {
+              "xRatio": 0.62,
+              "yRatio": 0.255
+            }
+          ]
+        },
+        {
+          "id": "wheat_se",
+          "kind": "wheat_field",
+          "polygon": [
+            {
+              "xRatio": 0.725,
+              "yRatio": 0.615
+            },
+            {
+              "xRatio": 0.825,
+              "yRatio": 0.6
+            },
+            {
+              "xRatio": 0.905,
+              "yRatio": 0.628
+            },
+            {
+              "xRatio": 0.91,
+              "yRatio": 0.745
+            },
+            {
+              "xRatio": 0.872,
+              "yRatio": 0.848
+            },
+            {
+              "xRatio": 0.79,
+              "yRatio": 0.87
+            },
+            {
+              "xRatio": 0.728,
+              "yRatio": 0.835
+            },
+            {
+              "xRatio": 0.72,
+              "yRatio": 0.715
+            }
+          ]
+        }
+      ],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.13,
+          "yRatio": 0.51
+        },
+        {
+          "xRatio": 0.2,
+          "yRatio": 0.17
+        },
+        {
+          "xRatio": 0.32,
+          "yRatio": 0.32
+        },
+        {
+          "xRatio": 0.57,
+          "yRatio": 0.25
+        },
+        {
+          "xRatio": 0.88,
+          "yRatio": 0.19
+        },
+        {
+          "xRatio": 0.86,
+          "yRatio": 0.49
+        },
+        {
+          "xRatio": 0.88,
+          "yRatio": 0.82
+        },
+        {
+          "xRatio": 0.69,
+          "yRatio": 0.8
+        },
+        {
+          "xRatio": 0.35,
+          "yRatio": 0.82
+        },
+        {
+          "xRatio": 0.15,
+          "yRatio": 0.86
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.79,
+        "yRatio": 0.27
+      },
+      "id": "meadow_03_wheat",
+      "name": "03 · Nông Trại Lúa Mì",
+      "subtitle": "Nắng chiều vàng rực trên sân đập lúa",
+      "nodeType": "combat",
+      "lightingPreset": "goldenHour",
+      "width": 3500,
+      "height": 2250,
+      "margin": 520,
+      "seed": 30303,
+      "defaultShowMobs": true,
+      "playerSpawn": {
+        "xRatio": 0.5,
+        "yRatio": 0.52
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.145,
+          "yRatio": 0.09
+        },
+        {
+          "xRatio": 0.305,
+          "yRatio": 0.075
+        },
+        {
+          "xRatio": 0.505,
+          "yRatio": 0.08
+        },
+        {
+          "xRatio": 0.705,
+          "yRatio": 0.078
+        },
+        {
+          "xRatio": 0.858,
+          "yRatio": 0.105
+        },
+        {
+          "xRatio": 0.936,
+          "yRatio": 0.215
+        },
+        {
+          "xRatio": 0.955,
+          "yRatio": 0.425
+        },
+        {
+          "xRatio": 0.946,
+          "yRatio": 0.63
+        },
+        {
+          "xRatio": 0.916,
+          "yRatio": 0.81
+        },
+        {
+          "xRatio": 0.832,
+          "yRatio": 0.908
+        },
+        {
+          "xRatio": 0.672,
+          "yRatio": 0.935
+        },
+        {
+          "xRatio": 0.495,
+          "yRatio": 0.922
+        },
+        {
+          "xRatio": 0.312,
+          "yRatio": 0.934
+        },
+        {
+          "xRatio": 0.152,
+          "yRatio": 0.896
+        },
+        {
+          "xRatio": 0.068,
+          "yRatio": 0.782
+        },
+        {
+          "xRatio": 0.045,
+          "yRatio": 0.562
+        },
+        {
+          "xRatio": 0.058,
+          "yRatio": 0.335
+        },
+        {
+          "xRatio": 0.084,
+          "yRatio": 0.182
+        }
+      ],
+      "paths": [
+        {
+          "id": "main_farm_lane",
+          "width": 158,
+          "points": [
+            {
+              "xRatio": -0.04,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.1,
+              "yRatio": 0.515
+            },
+            {
+              "xRatio": 0.2,
+              "yRatio": 0.51
+            },
+            {
+              "xRatio": 0.31,
+              "yRatio": 0.515
+            },
+            {
+              "xRatio": 0.44,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.58,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.7,
+              "yRatio": 0.515
+            },
+            {
+              "xRatio": 0.82,
+              "yRatio": 0.505
+            },
+            {
+              "xRatio": 0.92,
+              "yRatio": 0.495
+            },
+            {
+              "xRatio": 1.04,
+              "yRatio": 0.49
+            }
+          ]
+        },
+        {
+          "id": "nw_barn_lane",
+          "width": 120,
+          "points": [
+            {
+              "xRatio": 0.4,
+              "yRatio": 0.48
+            },
+            {
+              "xRatio": 0.34,
+              "yRatio": 0.43
+            },
+            {
+              "xRatio": 0.28,
+              "yRatio": 0.36
+            },
+            {
+              "xRatio": 0.22,
+              "yRatio": 0.3
+            }
+          ]
+        },
+        {
+          "id": "se_cart_lane",
+          "width": 112,
+          "points": [
+            {
+              "xRatio": 0.66,
+              "yRatio": 0.54
+            },
+            {
+              "xRatio": 0.7,
+              "yRatio": 0.56
+            },
+            {
+              "xRatio": 0.735,
+              "yRatio": 0.54
+            },
+            {
+              "xRatio": 0.75,
+              "yRatio": 0.505
+            },
+            {
+              "xRatio": 0.7,
+              "yRatio": 0.66
+            },
+            {
+              "xRatio": 0.695,
+              "yRatio": 0.78
+            },
+            {
+              "xRatio": 0.69,
+              "yRatio": 0.89
+            }
+          ]
+        },
+        {
+          "id": "north_harvest_track",
+          "width": 102,
+          "points": [
+            {
+              "xRatio": 0.54,
+              "yRatio": 0.36
+            },
+            {
+              "xRatio": 0.565,
+              "yRatio": 0.29
+            },
+            {
+              "xRatio": 0.585,
+              "yRatio": 0.2
+            },
+            {
+              "xRatio": 0.59,
+              "yRatio": 0.11
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room03_wheat.js",
+      "wheatFields": [
+        {
+          "id": "wheat_sw",
+          "polygon": [
+            {
+              "xRatio": 0.085,
+              "yRatio": 0.595
+            },
+            {
+              "xRatio": 0.175,
+              "yRatio": 0.58
+            },
+            {
+              "xRatio": 0.27,
+              "yRatio": 0.595
+            },
+            {
+              "xRatio": 0.28,
+              "yRatio": 0.71
+            },
+            {
+              "xRatio": 0.268,
+              "yRatio": 0.845
+            },
+            {
+              "xRatio": 0.215,
+              "yRatio": 0.875
+            },
+            {
+              "xRatio": 0.145,
+              "yRatio": 0.842
+            },
+            {
+              "xRatio": 0.086,
+              "yRatio": 0.742
+            }
+          ]
+        },
+        {
+          "id": "wheat_nw_mid",
+          "polygon": [
+            {
+              "xRatio": 0.34,
+              "yRatio": 0.135
+            },
+            {
+              "xRatio": 0.44,
+              "yRatio": 0.12
+            },
+            {
+              "xRatio": 0.532,
+              "yRatio": 0.132
+            },
+            {
+              "xRatio": 0.54,
+              "yRatio": 0.228
+            },
+            {
+              "xRatio": 0.512,
+              "yRatio": 0.276
+            },
+            {
+              "xRatio": 0.405,
+              "yRatio": 0.28
+            },
+            {
+              "xRatio": 0.345,
+              "yRatio": 0.258
+            }
+          ]
+        },
+        {
+          "id": "wheat_ne",
+          "polygon": [
+            {
+              "xRatio": 0.625,
+              "yRatio": 0.155
+            },
+            {
+              "xRatio": 0.745,
+              "yRatio": 0.14
+            },
+            {
+              "xRatio": 0.865,
+              "yRatio": 0.165
+            },
+            {
+              "xRatio": 0.9,
+              "yRatio": 0.255
+            },
+            {
+              "xRatio": 0.892,
+              "yRatio": 0.365
+            },
+            {
+              "xRatio": 0.805,
+              "yRatio": 0.378
+            },
+            {
+              "xRatio": 0.72,
+              "yRatio": 0.362
+            },
+            {
+              "xRatio": 0.665,
+              "yRatio": 0.305
+            },
+            {
+              "xRatio": 0.62,
+              "yRatio": 0.255
+            }
+          ]
+        },
+        {
+          "id": "wheat_se",
+          "polygon": [
+            {
+              "xRatio": 0.725,
+              "yRatio": 0.615
+            },
+            {
+              "xRatio": 0.825,
+              "yRatio": 0.6
+            },
+            {
+              "xRatio": 0.905,
+              "yRatio": 0.628
+            },
+            {
+              "xRatio": 0.91,
+              "yRatio": 0.745
+            },
+            {
+              "xRatio": 0.872,
+              "yRatio": 0.848
+            },
+            {
+              "xRatio": 0.79,
+              "yRatio": 0.87
+            },
+            {
+              "xRatio": 0.728,
+              "yRatio": 0.835
+            },
+            {
+              "xRatio": 0.72,
+              "yRatio": 0.715
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "roomType": "meadow_megalith",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "megalith_nw",
+          "kind": "megalith_standing",
+          "xRatio": 0.34,
+          "yRatio": 0.3,
+          "r": 56
+        },
+        {
+          "id": "megalith_ne",
+          "kind": "megalith_standing",
+          "xRatio": 0.66,
+          "yRatio": 0.3,
+          "r": 56
+        },
+        {
+          "id": "megalith_sw",
+          "kind": "megalith_standing",
+          "xRatio": 0.33,
+          "yRatio": 0.72,
+          "r": 56
+        },
+        {
+          "id": "megalith_se",
+          "kind": "megalith_standing",
+          "xRatio": 0.67,
+          "yRatio": 0.72,
+          "r": 56
+        },
+        {
+          "id": "megalith_w_fallen",
+          "kind": "megalith_fallen",
+          "xRatio": 0.21,
+          "yRatio": 0.51,
+          "r": 68
+        },
+        {
+          "id": "megalith_e_fallen",
+          "kind": "megalith_fallen",
+          "xRatio": 0.79,
+          "yRatio": 0.51,
+          "r": 68
+        },
+        {
+          "id": "brazier_nw",
+          "kind": "stone_brazier",
+          "xRatio": 0.4,
+          "yRatio": 0.38,
+          "r": 34
+        },
+        {
+          "id": "brazier_ne",
+          "kind": "stone_brazier",
+          "xRatio": 0.6,
+          "yRatio": 0.38,
+          "r": 34
+        },
+        {
+          "id": "brazier_sw",
+          "kind": "stone_brazier",
+          "xRatio": 0.4,
+          "yRatio": 0.66,
+          "r": 34
+        },
+        {
+          "id": "brazier_se",
+          "kind": "stone_brazier",
+          "xRatio": 0.6,
+          "yRatio": 0.66,
+          "r": 34
+        }
+      ],
+      "zones": [
+        {
+          "id": "stone_dais",
+          "kind": "stone_dais",
+          "xRatio": 0.5,
+          "yRatio": 0.52,
+          "radius": 560,
+          "innerRadius": 310
+        }
+      ],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.54
+        },
+        {
+          "xRatio": 0.21,
+          "yRatio": 0.3
+        },
+        {
+          "xRatio": 0.36,
+          "yRatio": 0.19
+        },
+        {
+          "xRatio": 0.64,
+          "yRatio": 0.19
+        },
+        {
+          "xRatio": 0.79,
+          "yRatio": 0.3
+        },
+        {
+          "xRatio": 0.86,
+          "yRatio": 0.53
+        },
+        {
+          "xRatio": 0.8,
+          "yRatio": 0.73
+        },
+        {
+          "xRatio": 0.62,
+          "yRatio": 0.83
+        },
+        {
+          "xRatio": 0.38,
+          "yRatio": 0.83
+        },
+        {
+          "xRatio": 0.2,
+          "yRatio": 0.73
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.5,
+        "yRatio": 0.21
+      },
+      "id": "meadow_04_megalith",
+      "name": "04 · Vòng Đá Cự Thạch",
+      "subtitle": "Chiều tà huyền bí quanh bệ cổ ngữ",
+      "nodeType": "elite",
+      "lightingPreset": "mysticTwilight",
+      "width": 3600,
+      "height": 2400,
+      "margin": 520,
+      "seed": 40404,
+      "defaultShowMobs": true,
+      "playerSpawn": {
+        "xRatio": 0.5,
+        "yRatio": 0.52
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.145,
+          "yRatio": 0.095
+        },
+        {
+          "xRatio": 0.285,
+          "yRatio": 0.076
+        },
+        {
+          "xRatio": 0.42,
+          "yRatio": 0.072
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.07
+        },
+        {
+          "xRatio": 0.59,
+          "yRatio": 0.074
+        },
+        {
+          "xRatio": 0.73,
+          "yRatio": 0.078
+        },
+        {
+          "xRatio": 0.865,
+          "yRatio": 0.108
+        },
+        {
+          "xRatio": 0.935,
+          "yRatio": 0.215
+        },
+        {
+          "xRatio": 0.955,
+          "yRatio": 0.39
+        },
+        {
+          "xRatio": 0.952,
+          "yRatio": 0.575
+        },
+        {
+          "xRatio": 0.934,
+          "yRatio": 0.76
+        },
+        {
+          "xRatio": 0.862,
+          "yRatio": 0.892
+        },
+        {
+          "xRatio": 0.72,
+          "yRatio": 0.932
+        },
+        {
+          "xRatio": 0.56,
+          "yRatio": 0.928
+        },
+        {
+          "xRatio": 0.425,
+          "yRatio": 0.935
+        },
+        {
+          "xRatio": 0.275,
+          "yRatio": 0.922
+        },
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.89
+        },
+        {
+          "xRatio": 0.068,
+          "yRatio": 0.765
+        },
+        {
+          "xRatio": 0.045,
+          "yRatio": 0.555
+        },
+        {
+          "xRatio": 0.058,
+          "yRatio": 0.315
+        },
+        {
+          "xRatio": 0.088,
+          "yRatio": 0.178
+        }
+      ],
+      "paths": [
+        {
+          "id": "west_sanctuary_trail",
+          "width": 136,
+          "points": [
+            {
+              "xRatio": 0,
+              "yRatio": 0.54
+            },
+            {
+              "xRatio": 0.09,
+              "yRatio": 0.535
+            },
+            {
+              "xRatio": 0.18,
+              "yRatio": 0.56
+            },
+            {
+              "xRatio": 0.27,
+              "yRatio": 0.545
+            },
+            {
+              "xRatio": 0.345,
+              "yRatio": 0.525
+            }
+          ]
+        },
+        {
+          "id": "east_sanctuary_trail",
+          "width": 136,
+          "points": [
+            {
+              "xRatio": 1,
+              "yRatio": 0.5
+            },
+            {
+              "xRatio": 0.9,
+              "yRatio": 0.515
+            },
+            {
+              "xRatio": 0.81,
+              "yRatio": 0.555
+            },
+            {
+              "xRatio": 0.725,
+              "yRatio": 0.54
+            },
+            {
+              "xRatio": 0.655,
+              "yRatio": 0.522
+            }
+          ]
+        },
+        {
+          "id": "north_shrine_approach",
+          "width": 108,
+          "points": [
+            {
+              "xRatio": 0.5,
+              "yRatio": 0.105
+            },
+            {
+              "xRatio": 0.496,
+              "yRatio": 0.175
+            },
+            {
+              "xRatio": 0.502,
+              "yRatio": 0.245
+            },
+            {
+              "xRatio": 0.5,
+              "yRatio": 0.315
+            },
+            {
+              "xRatio": 0.5,
+              "yRatio": 0.352
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room04_megalith.js",
+      "stoneDais": {
+        "xRatio": 0.5,
+        "yRatio": 0.52,
+        "radius": 560,
+        "innerRadius": 310,
+        "runeCount": 12,
+        "style": "megalith"
+      }
+    },
+    {
+      "roomType": "meadow_shop",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "camp_great_oak",
+          "kind": "great_oak",
+          "xRatio": 0.4,
+          "yRatio": 0.28,
+          "r": 64
+        },
+        {
+          "id": "camp_merchant_wagon",
+          "kind": "merchant_wagon",
+          "xRatio": 0.63,
+          "yRatio": 0.3,
+          "r": 72
+        },
+        {
+          "id": "shop_pedestal_left",
+          "kind": "rune_pedestal",
+          "xRatio": 0.42,
+          "yRatio": 0.46,
+          "r": 20
+        },
+        {
+          "id": "shop_pedestal_center",
+          "kind": "rune_pedestal",
+          "xRatio": 0.52,
+          "yRatio": 0.45,
+          "r": 20
+        },
+        {
+          "id": "shop_pedestal_right",
+          "kind": "rune_pedestal",
+          "xRatio": 0.62,
+          "yRatio": 0.46,
+          "r": 20
+        },
+        {
+          "id": "camp_campfire_kettle",
+          "kind": "campfire_kettle",
+          "xRatio": 0.28,
+          "yRatio": 0.47,
+          "r": 34
+        },
+        {
+          "id": "camp_merchant_npc",
+          "kind": "merchant_npc",
+          "xRatio": 0.35,
+          "yRatio": 0.41,
+          "r": 22
+        },
+        {
+          "id": "camp_supply_crates",
+          "kind": "supply_crates",
+          "xRatio": 0.74,
+          "yRatio": 0.36,
+          "r": 38
+        },
+        {
+          "id": "camp_lantern_west",
+          "kind": "lantern_post",
+          "xRatio": 0.22,
+          "yRatio": 0.51,
+          "r": 14
+        },
+        {
+          "id": "camp_lantern_east_n",
+          "kind": "lantern_post",
+          "xRatio": 0.76,
+          "yRatio": 0.49,
+          "r": 14
+        },
+        {
+          "id": "camp_lantern_east_s",
+          "kind": "lantern_post",
+          "xRatio": 0.84,
+          "yRatio": 0.58,
+          "r": 14
+        },
+        {
+          "id": "exit_signpost",
+          "kind": "signpost",
+          "xRatio": 0.895,
+          "yRatio": 0.482,
+          "r": 16
+        },
+        {
+          "id": "camp_woodpile",
+          "kind": "woodpile",
+          "xRatio": 0.215,
+          "yRatio": 0.425,
+          "r": 28
+        },
+        {
+          "id": "camp_barrels_wagon",
+          "kind": "barrels",
+          "xRatio": 0.705,
+          "yRatio": 0.315,
+          "r": 26
+        },
+        {
+          "id": "camp_fence_nw",
+          "kind": "fence_h",
+          "xRatio": 0.255,
+          "yRatio": 0.225,
+          "r": 34
+        },
+        {
+          "id": "camp_fence_ne",
+          "kind": "fence_h",
+          "xRatio": 0.745,
+          "yRatio": 0.168,
+          "r": 34
+        }
+      ],
+      "zones": [],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.14,
+          "yRatio": 0.62
+        },
+        {
+          "xRatio": 0.22,
+          "yRatio": 0.29
+        },
+        {
+          "xRatio": 0.52,
+          "yRatio": 0.18
+        },
+        {
+          "xRatio": 0.8,
+          "yRatio": 0.25
+        },
+        {
+          "xRatio": 0.83,
+          "yRatio": 0.7
+        },
+        {
+          "xRatio": 0.42,
+          "yRatio": 0.82
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.78,
+        "yRatio": 0.24
+      },
+      "id": "meadow_05_shop",
+      "name": "05 · Trại Thương Nhân",
+      "subtitle": "Chiều tà ấm áp bên bếp lửa & xe hàng",
+      "nodeType": "shop",
+      "lightingPreset": "goldenHour",
+      "width": 2600,
+      "height": 1800,
+      "margin": 520,
+      "seed": 50505,
+      "defaultShowMobs": false,
+      "playerSpawn": {
+        "xRatio": 0.2,
+        "yRatio": 0.62
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.165,
+          "yRatio": 0.112
+        },
+        {
+          "xRatio": 0.305,
+          "yRatio": 0.084
+        },
+        {
+          "xRatio": 0.455,
+          "yRatio": 0.08
+        },
+        {
+          "xRatio": 0.605,
+          "yRatio": 0.083
+        },
+        {
+          "xRatio": 0.745,
+          "yRatio": 0.098
+        },
+        {
+          "xRatio": 0.865,
+          "yRatio": 0.145
+        },
+        {
+          "xRatio": 0.928,
+          "yRatio": 0.255
+        },
+        {
+          "xRatio": 0.95,
+          "yRatio": 0.405
+        },
+        {
+          "xRatio": 0.948,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.925,
+          "yRatio": 0.715
+        },
+        {
+          "xRatio": 0.862,
+          "yRatio": 0.84
+        },
+        {
+          "xRatio": 0.748,
+          "yRatio": 0.904
+        },
+        {
+          "xRatio": 0.6,
+          "yRatio": 0.92
+        },
+        {
+          "xRatio": 0.44,
+          "yRatio": 0.916
+        },
+        {
+          "xRatio": 0.295,
+          "yRatio": 0.902
+        },
+        {
+          "xRatio": 0.165,
+          "yRatio": 0.858
+        },
+        {
+          "xRatio": 0.082,
+          "yRatio": 0.752
+        },
+        {
+          "xRatio": 0.052,
+          "yRatio": 0.605
+        },
+        {
+          "xRatio": 0.05,
+          "yRatio": 0.445
+        },
+        {
+          "xRatio": 0.072,
+          "yRatio": 0.275
+        },
+        {
+          "xRatio": 0.108,
+          "yRatio": 0.178
+        }
+      ],
+      "paths": [
+        {
+          "id": "merchant_trade_trail",
+          "width": 146,
+          "points": [
+            {
+              "xRatio": -0.05,
+              "yRatio": 0.62
+            },
+            {
+              "xRatio": 0.08,
+              "yRatio": 0.622
+            },
+            {
+              "xRatio": 0.2,
+              "yRatio": 0.62
+            },
+            {
+              "xRatio": 0.36,
+              "yRatio": 0.608
+            },
+            {
+              "xRatio": 0.52,
+              "yRatio": 0.59
+            },
+            {
+              "xRatio": 0.66,
+              "yRatio": 0.572
+            },
+            {
+              "xRatio": 0.8,
+              "yRatio": 0.55
+            },
+            {
+              "xRatio": 0.92,
+              "yRatio": 0.534
+            },
+            {
+              "xRatio": 1.05,
+              "yRatio": 0.52
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room05_shop.js",
+      "shopSlots": [
+        {
+          "id": "slot_left",
+          "xRatio": 0.42,
+          "yRatio": 0.46,
+          "label": "Thẻ 1"
+        },
+        {
+          "id": "slot_center",
+          "xRatio": 0.52,
+          "yRatio": 0.45,
+          "label": "Thẻ 2"
+        },
+        {
+          "id": "slot_right",
+          "xRatio": 0.62,
+          "yRatio": 0.46,
+          "label": "Thẻ 3"
+        }
+      ],
+      "exitPortal": {
+        "xRatio": 0.9,
+        "yRatio": 0.52,
+        "kind": "signpost",
+        "label": "Lối ra"
+      }
+    },
+    {
+      "roomType": "meadow_event",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "sacred_chest_altar",
+          "kind": "rune_chest_altar",
+          "xRatio": 0.5,
+          "yRatio": 0.47,
+          "r": 56
+        },
+        {
+          "id": "sacred_rune_statue",
+          "kind": "rune_statue",
+          "xRatio": 0.5,
+          "yRatio": 0.28,
+          "r": 54
+        },
+        {
+          "id": "inscribed_stone_nw",
+          "kind": "inscribed_stone",
+          "xRatio": 0.32,
+          "yRatio": 0.36,
+          "r": 32
+        },
+        {
+          "id": "inscribed_stone_ne",
+          "kind": "inscribed_stone",
+          "xRatio": 0.68,
+          "yRatio": 0.36,
+          "r": 32
+        },
+        {
+          "id": "inscribed_stone_sw",
+          "kind": "inscribed_stone",
+          "xRatio": 0.32,
+          "yRatio": 0.66,
+          "r": 32
+        },
+        {
+          "id": "inscribed_stone_se",
+          "kind": "inscribed_stone",
+          "xRatio": 0.68,
+          "yRatio": 0.66,
+          "r": 32
+        }
+      ],
+      "zones": [
+        {
+          "id": "sacred_spring_pool",
+          "kind": "sacred_spring",
+          "xRatio": 0.5,
+          "yRatio": 0.5
+        }
+      ],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.84,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.75,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.17
+        },
+        {
+          "xRatio": 0.25,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.16,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.25,
+          "yRatio": 0.76
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.83
+        },
+        {
+          "xRatio": 0.75,
+          "yRatio": 0.76
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.5,
+        "yRatio": 0.47
+      },
+      "id": "meadow_06_event",
+      "name": "06 · Suối Thần Cổ Ngữ",
+      "subtitle": "Khoảng rừng linh thiêng lọt ba luồng nắng",
+      "nodeType": "event",
+      "lightingPreset": "morningDew",
+      "width": 2800,
+      "height": 1900,
+      "margin": 520,
+      "seed": 60606,
+      "defaultShowMobs": true,
+      "playerSpawn": {
+        "xRatio": 0.24,
+        "yRatio": 0.56
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.08
+        },
+        {
+          "xRatio": 0.618,
+          "yRatio": 0.088
+        },
+        {
+          "xRatio": 0.728,
+          "yRatio": 0.118
+        },
+        {
+          "xRatio": 0.822,
+          "yRatio": 0.172
+        },
+        {
+          "xRatio": 0.892,
+          "yRatio": 0.252
+        },
+        {
+          "xRatio": 0.934,
+          "yRatio": 0.355
+        },
+        {
+          "xRatio": 0.95,
+          "yRatio": 0.478
+        },
+        {
+          "xRatio": 0.946,
+          "yRatio": 0.585
+        },
+        {
+          "xRatio": 0.916,
+          "yRatio": 0.695
+        },
+        {
+          "xRatio": 0.862,
+          "yRatio": 0.79
+        },
+        {
+          "xRatio": 0.782,
+          "yRatio": 0.86
+        },
+        {
+          "xRatio": 0.678,
+          "yRatio": 0.902
+        },
+        {
+          "xRatio": 0.562,
+          "yRatio": 0.92
+        },
+        {
+          "xRatio": 0.442,
+          "yRatio": 0.918
+        },
+        {
+          "xRatio": 0.326,
+          "yRatio": 0.898
+        },
+        {
+          "xRatio": 0.222,
+          "yRatio": 0.856
+        },
+        {
+          "xRatio": 0.142,
+          "yRatio": 0.785
+        },
+        {
+          "xRatio": 0.086,
+          "yRatio": 0.688
+        },
+        {
+          "xRatio": 0.056,
+          "yRatio": 0.578
+        },
+        {
+          "xRatio": 0.05,
+          "yRatio": 0.468
+        },
+        {
+          "xRatio": 0.068,
+          "yRatio": 0.352
+        },
+        {
+          "xRatio": 0.112,
+          "yRatio": 0.248
+        },
+        {
+          "xRatio": 0.184,
+          "yRatio": 0.168
+        },
+        {
+          "xRatio": 0.28,
+          "yRatio": 0.114
+        },
+        {
+          "xRatio": 0.386,
+          "yRatio": 0.086
+        }
+      ],
+      "paths": [
+        {
+          "id": "west_sacred_approach",
+          "width": 118,
+          "points": [
+            {
+              "xRatio": -0.05,
+              "yRatio": 0.56
+            },
+            {
+              "xRatio": 0.05,
+              "yRatio": 0.565
+            },
+            {
+              "xRatio": 0.15,
+              "yRatio": 0.562
+            },
+            {
+              "xRatio": 0.24,
+              "yRatio": 0.556
+            },
+            {
+              "xRatio": 0.315,
+              "yRatio": 0.525
+            },
+            {
+              "xRatio": 0.372,
+              "yRatio": 0.495
+            }
+          ]
+        },
+        {
+          "id": "east_forest_exit",
+          "width": 102,
+          "points": [
+            {
+              "xRatio": 0.74,
+              "yRatio": 0.5
+            },
+            {
+              "xRatio": 0.84,
+              "yRatio": 0.508
+            },
+            {
+              "xRatio": 0.94,
+              "yRatio": 0.502
+            },
+            {
+              "xRatio": 1.05,
+              "yRatio": 0.5
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room06_event.js",
+      "eventNode": {
+        "id": "sacred_chest",
+        "kind": "rune_chest_altar",
+        "xRatio": 0.5,
+        "yRatio": 0.47
+      },
+      "vengeanceSpawns": [
+        {
+          "xRatio": 0.84,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.75,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.17
+        },
+        {
+          "xRatio": 0.25,
+          "yRatio": 0.24
+        },
+        {
+          "xRatio": 0.16,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.25,
+          "yRatio": 0.76
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.83
+        },
+        {
+          "xRatio": 0.75,
+          "yRatio": 0.76
+        }
+      ]
+    },
+    {
+      "roomType": "meadow_boss",
+      "walkableShape": "polygon",
+      "obstacles": [
+        {
+          "id": "pillar_nw",
+          "kind": "ancient_pillar_roots",
+          "xRatio": 0.27,
+          "yRatio": 0.27,
+          "r": 62
+        },
+        {
+          "id": "pillar_ne",
+          "kind": "ancient_pillar_roots",
+          "xRatio": 0.73,
+          "yRatio": 0.27,
+          "r": 62
+        },
+        {
+          "id": "pillar_sw",
+          "kind": "ancient_pillar_roots",
+          "xRatio": 0.27,
+          "yRatio": 0.75,
+          "r": 62
+        },
+        {
+          "id": "pillar_se",
+          "kind": "ancient_pillar_roots",
+          "xRatio": 0.73,
+          "yRatio": 0.75,
+          "r": 62
+        },
+        {
+          "id": "brazier_nw",
+          "kind": "arena_brazier",
+          "xRatio": 0.35,
+          "yRatio": 0.22,
+          "r": 40
+        },
+        {
+          "id": "brazier_ne",
+          "kind": "arena_brazier",
+          "xRatio": 0.65,
+          "yRatio": 0.22,
+          "r": 40
+        },
+        {
+          "id": "brazier_sw",
+          "kind": "arena_brazier",
+          "xRatio": 0.35,
+          "yRatio": 0.8,
+          "r": 40
+        },
+        {
+          "id": "brazier_se",
+          "kind": "arena_brazier",
+          "xRatio": 0.65,
+          "yRatio": 0.8,
+          "r": 40
+        },
+        {
+          "id": "banner_nw",
+          "kind": "tattered_banner",
+          "xRatio": 0.18,
+          "yRatio": 0.38,
+          "r": 18
+        },
+        {
+          "id": "banner_sw",
+          "kind": "tattered_banner",
+          "xRatio": 0.18,
+          "yRatio": 0.66,
+          "r": 18
+        },
+        {
+          "id": "banner_ne",
+          "kind": "tattered_banner",
+          "xRatio": 0.82,
+          "yRatio": 0.38,
+          "r": 18
+        },
+        {
+          "id": "banner_se",
+          "kind": "tattered_banner",
+          "xRatio": 0.82,
+          "yRatio": 0.66,
+          "r": 18
+        },
+        {
+          "id": "east_sealed_rune_gate",
+          "kind": "sealed_rune_gate",
+          "xRatio": 0.89,
+          "yRatio": 0.52,
+          "r": 48
+        }
+      ],
+      "zones": [
+        {
+          "id": "boss_crater",
+          "kind": "boss_crater",
+          "xRatio": 0.5,
+          "yRatio": 0.52,
+          "rx": 1460,
+          "ry": 920,
+          "innerRx": 1120,
+          "innerRy": 700
+        }
+      ],
+      "spawnAnchors": [
+        {
+          "xRatio": 0.24,
+          "yRatio": 0.38
+        },
+        {
+          "xRatio": 0.24,
+          "yRatio": 0.66
+        },
+        {
+          "xRatio": 0.38,
+          "yRatio": 0.28
+        },
+        {
+          "xRatio": 0.62,
+          "yRatio": 0.28
+        },
+        {
+          "xRatio": 0.76,
+          "yRatio": 0.38
+        },
+        {
+          "xRatio": 0.76,
+          "yRatio": 0.66
+        },
+        {
+          "xRatio": 0.62,
+          "yRatio": 0.76
+        },
+        {
+          "xRatio": 0.38,
+          "yRatio": 0.76
+        }
+      ],
+      "chestSpot": {
+        "xRatio": 0.8,
+        "yRatio": 0.52
+      },
+      "id": "meadow_07_boss",
+      "name": "07 · Đấu Trường Vua Slime",
+      "subtitle": "Lòng chảo đá cổ dưới nắng chiều xiên gắt",
+      "nodeType": "boss",
+      "lightingPreset": "goldenHour",
+      "width": 3600,
+      "height": 2400,
+      "margin": 520,
+      "seed": 70707,
+      "defaultShowMobs": true,
+      "playerSpawn": {
+        "xRatio": 0.2,
+        "yRatio": 0.52
+      },
+      "walkablePolygon": [
+        {
+          "xRatio": 0.145,
+          "yRatio": 0.098
+        },
+        {
+          "xRatio": 0.295,
+          "yRatio": 0.078
+        },
+        {
+          "xRatio": 0.435,
+          "yRatio": 0.075
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.075
+        },
+        {
+          "xRatio": 0.575,
+          "yRatio": 0.076
+        },
+        {
+          "xRatio": 0.715,
+          "yRatio": 0.08
+        },
+        {
+          "xRatio": 0.858,
+          "yRatio": 0.112
+        },
+        {
+          "xRatio": 0.932,
+          "yRatio": 0.22
+        },
+        {
+          "xRatio": 0.95,
+          "yRatio": 0.388
+        },
+        {
+          "xRatio": 0.95,
+          "yRatio": 0.568
+        },
+        {
+          "xRatio": 0.93,
+          "yRatio": 0.768
+        },
+        {
+          "xRatio": 0.856,
+          "yRatio": 0.89
+        },
+        {
+          "xRatio": 0.71,
+          "yRatio": 0.925
+        },
+        {
+          "xRatio": 0.565,
+          "yRatio": 0.922
+        },
+        {
+          "xRatio": 0.43,
+          "yRatio": 0.925
+        },
+        {
+          "xRatio": 0.285,
+          "yRatio": 0.916
+        },
+        {
+          "xRatio": 0.142,
+          "yRatio": 0.884
+        },
+        {
+          "xRatio": 0.068,
+          "yRatio": 0.762
+        },
+        {
+          "xRatio": 0.05,
+          "yRatio": 0.562
+        },
+        {
+          "xRatio": 0.052,
+          "yRatio": 0.345
+        },
+        {
+          "xRatio": 0.082,
+          "yRatio": 0.195
+        }
+      ],
+      "paths": [
+        {
+          "id": "west_boss_approach",
+          "width": 156,
+          "points": [
+            {
+              "xRatio": -0.05,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.05,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.11,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.19,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.26,
+              "yRatio": 0.52
+            }
+          ]
+        },
+        {
+          "id": "east_rune_gate_exit",
+          "width": 148,
+          "points": [
+            {
+              "xRatio": 0.74,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.81,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.89,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 0.96,
+              "yRatio": 0.52
+            },
+            {
+              "xRatio": 1.05,
+              "yRatio": 0.52
+            }
+          ]
+        }
+      ],
+      "sourceFile": "meadow/rooms/room07_boss.js",
+      "craterRing": {
+        "xRatio": 0.5,
+        "yRatio": 0.52,
+        "rx": 1460,
+        "ry": 920,
+        "innerRx": 1120,
+        "innerRy": 700,
+        "tierDepth": 74
+      },
+      "bossSpawn": {
+        "xRatio": 0.56,
+        "yRatio": 0.52,
+        "name": "Slime Vua Nuốt Chữ",
+        "word": "monarch",
+        "scale": 2.55
+      },
+      "exitPortal": {
+        "xRatio": 0.89,
+        "yRatio": 0.52,
+        "kind": "sealed_rune_gate",
+        "label": "Cổng Rừng Sâu"
+      }
+    }
+  ]
+}

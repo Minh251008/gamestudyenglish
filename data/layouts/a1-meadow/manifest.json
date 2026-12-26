@@ -1,0 +1,183 @@
+{
+  "region": "a1-meadow",
+  "title": "Thảo Nguyên Xanh (A1)",
+  "contractVersion": "1.0",
+  "status": "approved",
+  "roomCount": 7,
+  "packFile": "a1_meadow_pack.json",
+  "previewUrl": "../../preview_a1_meadow.html",
+  "handoffDoc": "../../meadow/HANDOFF_A1_MEADOW.md",
+  "routeGraph": {
+    "tiers": [
+      {
+        "tier": 0,
+        "label": "Chặng I · Khởi hành",
+        "roomIds": [
+          "meadow_01_windmill"
+        ]
+      },
+      {
+        "tier": 1,
+        "label": "Chặng II · Nhánh đồng quê",
+        "roomIds": [
+          "meadow_02_brook",
+          "meadow_03_wheat"
+        ]
+      },
+      {
+        "tier": 2,
+        "label": "Chặng III · Ngã ba thử thách",
+        "roomIds": [
+          "meadow_04_megalith",
+          "meadow_05_shop",
+          "meadow_06_event"
+        ]
+      },
+      {
+        "tier": 3,
+        "label": "Chặng IV · Đỉnh cao tầng",
+        "roomIds": [
+          "meadow_07_boss"
+        ]
+      }
+    ],
+    "edges": [
+      [
+        "meadow_01_windmill",
+        "meadow_02_brook"
+      ],
+      [
+        "meadow_01_windmill",
+        "meadow_03_wheat"
+      ],
+      [
+        "meadow_02_brook",
+        "meadow_04_megalith"
+      ],
+      [
+        "meadow_02_brook",
+        "meadow_05_shop"
+      ],
+      [
+        "meadow_03_wheat",
+        "meadow_05_shop"
+      ],
+      [
+        "meadow_03_wheat",
+        "meadow_06_event"
+      ],
+      [
+        "meadow_04_megalith",
+        "meadow_07_boss"
+      ],
+      [
+        "meadow_05_shop",
+        "meadow_07_boss"
+      ],
+      [
+        "meadow_06_event",
+        "meadow_07_boss"
+      ]
+    ]
+  },
+  "rooms": [
+    {
+      "index": 0,
+      "id": "meadow_01_windmill",
+      "name": "01 · Đồng Cỏ Cối Xay Gió",
+      "nodeType": "combat",
+      "roomType": "meadow_windmill",
+      "lightingPreset": "morningDew",
+      "width": 3400,
+      "height": 2200,
+      "obstacleCount": 11,
+      "spawnCount": 10,
+      "zoneCount": 0,
+      "file": "rooms/room01_windmill.json"
+    },
+    {
+      "index": 1,
+      "id": "meadow_02_brook",
+      "name": "02 · Bờ Suối Guồng Nước",
+      "nodeType": "combat",
+      "roomType": "meadow_brook",
+      "lightingPreset": "brightNoon",
+      "width": 3400,
+      "height": 2200,
+      "obstacleCount": 11,
+      "spawnCount": 10,
+      "zoneCount": 4,
+      "file": "rooms/room02_brook.json"
+    },
+    {
+      "index": 2,
+      "id": "meadow_03_wheat",
+      "name": "03 · Nông Trại Lúa Mì",
+      "nodeType": "combat",
+      "roomType": "meadow_wheat",
+      "lightingPreset": "goldenHour",
+      "width": 3500,
+      "height": 2250,
+      "obstacleCount": 12,
+      "spawnCount": 10,
+      "zoneCount": 4,
+      "file": "rooms/room03_wheat.json"
+    },
+    {
+      "index": 3,
+      "id": "meadow_04_megalith",
+      "name": "04 · Vòng Đá Cự Thạch",
+      "nodeType": "elite",
+      "roomType": "meadow_megalith",
+      "lightingPreset": "mysticTwilight",
+      "width": 3600,
+      "height": 2400,
+      "obstacleCount": 10,
+      "spawnCount": 10,
+      "zoneCount": 1,
+      "file": "rooms/room04_megalith.json"
+    },
+    {
+      "index": 4,
+      "id": "meadow_05_shop",
+      "name": "05 · Trại Thương Nhân",
+      "nodeType": "shop",
+      "roomType": "meadow_shop",
+      "lightingPreset": "goldenHour",
+      "width": 2600,
+      "height": 1800,
+      "obstacleCount": 16,
+      "spawnCount": 6,
+      "zoneCount": 0,
+      "file": "rooms/room05_shop.json"
+    },
+    {
+      "index": 5,
+      "id": "meadow_06_event",
+      "name": "06 · Suối Thần Cổ Ngữ",
+      "nodeType": "event",
+      "roomType": "meadow_event",
+      "lightingPreset": "morningDew",
+      "width": 2800,
+      "height": 1900,
+      "obstacleCount": 6,
+      "spawnCount": 8,
+      "zoneCount": 1,
+      "file": "rooms/room06_event.json"
+    },
+    {
+      "index": 6,
+      "id": "meadow_07_boss",
+      "name": "07 · Đấu Trường Vua Slime",
+      "nodeType": "boss",
+      "roomType": "meadow_boss",
+      "lightingPreset": "goldenHour",
+      "width": 3600,
+      "height": 2400,
+      "obstacleCount": 13,
+      "spawnCount": 8,
+      "zoneCount": 1,
+      "file": "rooms/room07_boss.json"
+    }
+  ]
+}

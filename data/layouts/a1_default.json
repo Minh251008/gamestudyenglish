@@ -1,0 +1,22 @@
+{
+  "roomType": "arena_open",
+  "walkableShape": "rect",
+  "obstacles": [
+    { "xRatio": 0.28, "yRatio": 0.30, "r": 44, "kind": "pillar" },
+    { "xRatio": 0.72, "yRatio": 0.30, "r": 44, "kind": "pillar" },
+    { "xRatio": 0.28, "yRatio": 0.70, "r": 44, "kind": "pillar" },
+    { "xRatio": 0.72, "yRatio": 0.70, "r": 44, "kind": "pillar" }
+  ],
+  "zones": [],
+  "spawnAnchors": [
+    { "xRatio": 0.08, "yRatio": 0.22 },
+    { "xRatio": 0.08, "yRatio": 0.78 },
+    { "xRatio": 0.92, "yRatio": 0.22 },
+    { "xRatio": 0.92, "yRatio": 0.78 },
+    { "xRatio": 0.25, "yRatio": 0.12 },
+    { "xRatio": 0.75, "yRatio": 0.12 },
+    { "xRatio": 0.25, "yRatio": 0.88 },
+    { "xRatio": 0.75, "yRatio": 0.88 }
+  ],
+  "chestSpot": { "xRatio": 0.78, "yRatio": 0.24 }
+}

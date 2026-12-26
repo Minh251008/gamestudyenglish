@@ -1,0 +1,321 @@
+{
+  "roomType": "meadow_megalith",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "megalith_nw",
+      "kind": "megalith_standing",
+      "xRatio": 0.34,
+      "yRatio": 0.3,
+      "r": 56
+    },
+    {
+      "id": "megalith_ne",
+      "kind": "megalith_standing",
+      "xRatio": 0.66,
+      "yRatio": 0.3,
+      "r": 56
+    },
+    {
+      "id": "megalith_sw",
+      "kind": "megalith_standing",
+      "xRatio": 0.33,
+      "yRatio": 0.72,
+      "r": 56
+    },
+    {
+      "id": "megalith_se",
+      "kind": "megalith_standing",
+      "xRatio": 0.67,
+      "yRatio": 0.72,
+      "r": 56
+    },
+    {
+      "id": "megalith_w_fallen",
+      "kind": "megalith_fallen",
+      "xRatio": 0.21,
+      "yRatio": 0.51,
+      "r": 68
+    },
+    {
+      "id": "megalith_e_fallen",
+      "kind": "megalith_fallen",
+      "xRatio": 0.79,
+      "yRatio": 0.51,
+      "r": 68
+    },
+    {
+      "id": "brazier_nw",
+      "kind": "stone_brazier",
+      "xRatio": 0.4,
+      "yRatio": 0.38,
+      "r": 34
+    },
+    {
+      "id": "brazier_ne",
+      "kind": "stone_brazier",
+      "xRatio": 0.6,
+      "yRatio": 0.38,
+      "r": 34
+    },
+    {
+      "id": "brazier_sw",
+      "kind": "stone_brazier",
+      "xRatio": 0.4,
+      "yRatio": 0.66,
+      "r": 34
+    },
+    {
+      "id": "brazier_se",
+      "kind": "stone_brazier",
+      "xRatio": 0.6,
+      "yRatio": 0.66,
+      "r": 34
+    }
+  ],
+  "zones": [
+    {
+      "id": "stone_dais",
+      "kind": "stone_dais",
+      "xRatio": 0.5,
+      "yRatio": 0.52,
+      "radius": 560,
+      "innerRadius": 310
+    }
+  ],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.14,
+      "yRatio": 0.54
+    },
+    {
+      "xRatio": 0.21,
+      "yRatio": 0.3
+    },
+    {
+      "xRatio": 0.36,
+      "yRatio": 0.19
+    },
+    {
+      "xRatio": 0.64,
+      "yRatio": 0.19
+    },
+    {
+      "xRatio": 0.79,
+      "yRatio": 0.3
+    },
+    {
+      "xRatio": 0.86,
+      "yRatio": 0.53
+    },
+    {
+      "xRatio": 0.8,
+      "yRatio": 0.73
+    },
+    {
+      "xRatio": 0.62,
+      "yRatio": 0.83
+    },
+    {
+      "xRatio": 0.38,
+      "yRatio": 0.83
+    },
+    {
+      "xRatio": 0.2,
+      "yRatio": 0.73
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.5,
+    "yRatio": 0.21
+  },
+  "id": "meadow_04_megalith",
+  "name": "04 · Vòng Đá Cự Thạch",
+  "subtitle": "Chiều tà huyền bí quanh bệ cổ ngữ",
+  "nodeType": "elite",
+  "lightingPreset": "mysticTwilight",
+  "width": 3600,
+  "height": 2400,
+  "margin": 520,
+  "seed": 40404,
+  "defaultShowMobs": true,
+  "playerSpawn": {
+    "xRatio": 0.5,
+    "yRatio": 0.52
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.145,
+      "yRatio": 0.095
+    },
+    {
+      "xRatio": 0.285,
+      "yRatio": 0.076
+    },
+    {
+      "xRatio": 0.42,
+      "yRatio": 0.072
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.07
+    },
+    {
+      "xRatio": 0.59,
+      "yRatio": 0.074
+    },
+    {
+      "xRatio": 0.73,
+      "yRatio": 0.078
+    },
+    {
+      "xRatio": 0.865,
+      "yRatio": 0.108
+    },
+    {
+      "xRatio": 0.935,
+      "yRatio": 0.215
+    },
+    {
+      "xRatio": 0.955,
+      "yRatio": 0.39
+    },
+    {
+      "xRatio": 0.952,
+      "yRatio": 0.575
+    },
+    {
+      "xRatio": 0.934,
+      "yRatio": 0.76
+    },
+    {
+      "xRatio": 0.862,
+      "yRatio": 0.892
+    },
+    {
+      "xRatio": 0.72,
+      "yRatio": 0.932
+    },
+    {
+      "xRatio": 0.56,
+      "yRatio": 0.928
+    },
+    {
+      "xRatio": 0.425,
+      "yRatio": 0.935
+    },
+    {
+      "xRatio": 0.275,
+      "yRatio": 0.922
+    },
+    {
+      "xRatio": 0.14,
+      "yRatio": 0.89
+    },
+    {
+      "xRatio": 0.068,
+      "yRatio": 0.765
+    },
+    {
+      "xRatio": 0.045,
+      "yRatio": 0.555
+    },
+    {
+      "xRatio": 0.058,
+      "yRatio": 0.315
+    },
+    {
+      "xRatio": 0.088,
+      "yRatio": 0.178
+    }
+  ],
+  "paths": [
+    {
+      "id": "west_sanctuary_trail",
+      "width": 136,
+      "points": [
+        {
+          "xRatio": 0,
+          "yRatio": 0.54
+        },
+        {
+          "xRatio": 0.09,
+          "yRatio": 0.535
+        },
+        {
+          "xRatio": 0.18,
+          "yRatio": 0.56
+        },
+        {
+          "xRatio": 0.27,
+          "yRatio": 0.545
+        },
+        {
+          "xRatio": 0.345,
+          "yRatio": 0.525
+        }
+      ]
+    },
+    {
+      "id": "east_sanctuary_trail",
+      "width": 136,
+      "points": [
+        {
+          "xRatio": 1,
+          "yRatio": 0.5
+        },
+        {
+          "xRatio": 0.9,
+          "yRatio": 0.515
+        },
+        {
+          "xRatio": 0.81,
+          "yRatio": 0.555
+        },
+        {
+          "xRatio": 0.725,
+          "yRatio": 0.54
+        },
+        {
+          "xRatio": 0.655,
+          "yRatio": 0.522
+        }
+      ]
+    },
+    {
+      "id": "north_shrine_approach",
+      "width": 108,
+      "points": [
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.105
+        },
+        {
+          "xRatio": 0.496,
+          "yRatio": 0.175
+        },
+        {
+          "xRatio": 0.502,
+          "yRatio": 0.245
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.315
+        },
+        {
+          "xRatio": 0.5,
+          "yRatio": 0.352
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room04_megalith.js",
+  "stoneDais": {
+    "xRatio": 0.5,
+    "yRatio": 0.52,
+    "radius": 560,
+    "innerRadius": 310,
+    "runeCount": 12,
+    "style": "megalith"
+  }
+}

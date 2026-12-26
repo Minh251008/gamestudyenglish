@@ -1,0 +1,324 @@
+{
+  "roomType": "meadow_boss",
+  "walkableShape": "polygon",
+  "obstacles": [
+    {
+      "id": "pillar_nw",
+      "kind": "ancient_pillar_roots",
+      "xRatio": 0.27,
+      "yRatio": 0.27,
+      "r": 62
+    },
+    {
+      "id": "pillar_ne",
+      "kind": "ancient_pillar_roots",
+      "xRatio": 0.73,
+      "yRatio": 0.27,
+      "r": 62
+    },
+    {
+      "id": "pillar_sw",
+      "kind": "ancient_pillar_roots",
+      "xRatio": 0.27,
+      "yRatio": 0.75,
+      "r": 62
+    },
+    {
+      "id": "pillar_se",
+      "kind": "ancient_pillar_roots",
+      "xRatio": 0.73,
+      "yRatio": 0.75,
+      "r": 62
+    },
+    {
+      "id": "brazier_nw",
+      "kind": "arena_brazier",
+      "xRatio": 0.35,
+      "yRatio": 0.22,
+      "r": 40
+    },
+    {
+      "id": "brazier_ne",
+      "kind": "arena_brazier",
+      "xRatio": 0.65,
+      "yRatio": 0.22,
+      "r": 40
+    },
+    {
+      "id": "brazier_sw",
+      "kind": "arena_brazier",
+      "xRatio": 0.35,
+      "yRatio": 0.8,
+      "r": 40
+    },
+    {
+      "id": "brazier_se",
+      "kind": "arena_brazier",
+      "xRatio": 0.65,
+      "yRatio": 0.8,
+      "r": 40
+    },
+    {
+      "id": "banner_nw",
+      "kind": "tattered_banner",
+      "xRatio": 0.18,
+      "yRatio": 0.38,
+      "r": 18
+    },
+    {
+      "id": "banner_sw",
+      "kind": "tattered_banner",
+      "xRatio": 0.18,
+      "yRatio": 0.66,
+      "r": 18
+    },
+    {
+      "id": "banner_ne",
+      "kind": "tattered_banner",
+      "xRatio": 0.82,
+      "yRatio": 0.38,
+      "r": 18
+    },
+    {
+      "id": "banner_se",
+      "kind": "tattered_banner",
+      "xRatio": 0.82,
+      "yRatio": 0.66,
+      "r": 18
+    },
+    {
+      "id": "east_sealed_rune_gate",
+      "kind": "sealed_rune_gate",
+      "xRatio": 0.89,
+      "yRatio": 0.52,
+      "r": 48
+    }
+  ],
+  "zones": [
+    {
+      "id": "boss_crater",
+      "kind": "boss_crater",
+      "xRatio": 0.5,
+      "yRatio": 0.52,
+      "rx": 1460,
+      "ry": 920,
+      "innerRx": 1120,
+      "innerRy": 700
+    }
+  ],
+  "spawnAnchors": [
+    {
+      "xRatio": 0.24,
+      "yRatio": 0.38
+    },
+    {
+      "xRatio": 0.24,
+      "yRatio": 0.66
+    },
+    {
+      "xRatio": 0.38,
+      "yRatio": 0.28
+    },
+    {
+      "xRatio": 0.62,
+      "yRatio": 0.28
+    },
+    {
+      "xRatio": 0.76,
+      "yRatio": 0.38
+    },
+    {
+      "xRatio": 0.76,
+      "yRatio": 0.66
+    },
+    {
+      "xRatio": 0.62,
+      "yRatio": 0.76
+    },
+    {
+      "xRatio": 0.38,
+      "yRatio": 0.76
+    }
+  ],
+  "chestSpot": {
+    "xRatio": 0.8,
+    "yRatio": 0.52
+  },
+  "id": "meadow_07_boss",
+  "name": "07 · Đấu Trường Vua Slime",
+  "subtitle": "Lòng chảo đá cổ dưới nắng chiều xiên gắt",
+  "nodeType": "boss",
+  "lightingPreset": "goldenHour",
+  "width": 3600,
+  "height": 2400,
+  "margin": 520,
+  "seed": 70707,
+  "defaultShowMobs": true,
+  "playerSpawn": {
+    "xRatio": 0.2,
+    "yRatio": 0.52
+  },
+  "walkablePolygon": [
+    {
+      "xRatio": 0.145,
+      "yRatio": 0.098
+    },
+    {
+      "xRatio": 0.295,
+      "yRatio": 0.078
+    },
+    {
+      "xRatio": 0.435,
+      "yRatio": 0.075
+    },
+    {
+      "xRatio": 0.5,
+      "yRatio": 0.075
+    },
+    {
+      "xRatio": 0.575,
+      "yRatio": 0.076
+    },
+    {
+      "xRatio": 0.715,
+      "yRatio": 0.08
+    },
+    {
+      "xRatio": 0.858,
+      "yRatio": 0.112
+    },
+    {
+      "xRatio": 0.932,
+      "yRatio": 0.22
+    },
+    {
+      "xRatio": 0.95,
+      "yRatio": 0.388
+    },
+    {
+      "xRatio": 0.95,
+      "yRatio": 0.568
+    },
+    {
+      "xRatio": 0.93,
+      "yRatio": 0.768
+    },
+    {
+      "xRatio": 0.856,
+      "yRatio": 0.89
+    },
+    {
+      "xRatio": 0.71,
+      "yRatio": 0.925
+    },
+    {
+      "xRatio": 0.565,
+      "yRatio": 0.922
+    },
+    {
+      "xRatio": 0.43,
+      "yRatio": 0.925
+    },
+    {
+      "xRatio": 0.285,
+      "yRatio": 0.916
+    },
+    {
+      "xRatio": 0.142,
+      "yRatio": 0.884
+    },
+    {
+      "xRatio": 0.068,
+      "yRatio": 0.762
+    },
+    {
+      "xRatio": 0.05,
+      "yRatio": 0.562
+    },
+    {
+      "xRatio": 0.052,
+      "yRatio": 0.345
+    },
+    {
+      "xRatio": 0.082,
+      "yRatio": 0.195
+    }
+  ],
+  "paths": [
+    {
+      "id": "west_boss_approach",
+      "width": 156,
+      "points": [
+        {
+          "xRatio": -0.05,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.05,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.11,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.19,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.26,
+          "yRatio": 0.52
+        }
+      ]
+    },
+    {
+      "id": "east_rune_gate_exit",
+      "width": 148,
+      "points": [
+        {
+          "xRatio": 0.74,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.81,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.89,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 0.96,
+          "yRatio": 0.52
+        },
+        {
+          "xRatio": 1.05,
+          "yRatio": 0.52
+        }
+      ]
+    }
+  ],
+  "sourceFile": "meadow/rooms/room07_boss.js",
+  "craterRing": {
+    "xRatio": 0.5,
+    "yRatio": 0.52,
+    "rx": 1460,
+    "ry": 920,
+    "innerRx": 1120,
+    "innerRy": 700,
+    "tierDepth": 74
+  },
+  "bossSpawn": {
+    "xRatio": 0.56,
+    "yRatio": 0.52,
+    "name": "Slime Vua Nuốt Chữ",
+    "word": "monarch",
+    "scale": 2.55
+  },
+  "exitPortal": {
+    "xRatio": 0.89,
+    "yRatio": 0.52,
+    "kind": "sealed_rune_gate",
+    "label": "Cổng Rừng Sâu"
+  }
+}
